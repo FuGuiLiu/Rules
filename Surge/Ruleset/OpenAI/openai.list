@@ -1,17 +1,29 @@
+# =====================================================================
+# OpenAI / ChatGPT 专属分流规则（目标策略：ChatGPT）
+# 建议：绑定固定干净节点或落地节点，避免走 smart 自动切换触发风控
+# 注：stripe.com 已交由独立规则 Surge/Ruleset/Stripe/stripe.list 接管，避免冲突
+# =====================================================================
+
+# --- 核心域名 ---
 DOMAIN-KEYWORD,openai
-DOMAIN-SUFFIX,auth0.com
-DOMAIN-SUFFIX,challenges.cloudflare.com
+DOMAIN-SUFFIX,openai.com
 DOMAIN-SUFFIX,chatgpt.com
-DOMAIN-SUFFIX,client-api.arkoselabs.com
-DOMAIN-SUFFIX,events.statsigapi.net
-DOMAIN-SUFFIX,featuregates.org
-DOMAIN-SUFFIX,identrust.com
-DOMAIN-SUFFIX,intercom.io
-DOMAIN-SUFFIX,intercomcdn.com
+DOMAIN-SUFFIX,sora.com
+
+# --- 静态资源 / CDN ---
 DOMAIN-SUFFIX,oaistatic.com
 DOMAIN-SUFFIX,oaiusercontent.com
-DOMAIN-SUFFIX,openai.com
 DOMAIN-SUFFIX,openaiapi-site.azureedge.net
+
+# --- 认证 / 人机验证 / 特性开关 ---
+DOMAIN-SUFFIX,auth0.com
+DOMAIN-SUFFIX,challenges.cloudflare.com
+DOMAIN-SUFFIX,client-api.arkoselabs.com
+DOMAIN-SUFFIX,featuregates.org
+DOMAIN-SUFFIX,identrust.com
+
+# --- 遥测 / 客服（与 Claude/anthropic.list 重叠的通用域名，保留以兼容独立引用）---
+DOMAIN-SUFFIX,events.statsigapi.net
+DOMAIN-SUFFIX,intercom.io
+DOMAIN-SUFFIX,intercomcdn.com
 DOMAIN-SUFFIX,sentry.io
-DOMAIN-SUFFIX,stripe.com
-DOMAIN-SUFFIX,sora.com

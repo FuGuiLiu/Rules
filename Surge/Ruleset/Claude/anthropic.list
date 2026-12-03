@@ -1,4 +1,9 @@
-# 核心域名（DOMAIN-SUFFIX 已覆盖所有 *.anthropic.com 子域名）
+# =====================================================================
+# Claude / Anthropic 专属分流规则（目标策略：Anthropic）
+# 建议：绑定固定干净节点或落地节点，避免走 smart 自动切换触发风控
+# =====================================================================
+
+# --- 核心域名（DOMAIN-SUFFIX 已覆盖所有子域名）---
 DOMAIN-SUFFIX,anthropic.com
 DOMAIN-SUFFIX,claude.ai
 DOMAIN-SUFFIX,claude.com
@@ -7,27 +12,27 @@ DOMAIN-SUFFIX,claudemcpclient.com
 DOMAIN-SUFFIX,claudemcpcontent.com
 DOMAIN-SUFFIX,claudeusercontent.com
 
-# CDN 和静态资源
+# --- CDN / 静态资源 ---
 DOMAIN,servd-anthropic-website.b-cdn.net
 DOMAIN,anthropic.com.cdn.cloudflare.net
 
-# 认证 / 内容
+# --- 认证 / 内容 ---
 DOMAIN,anthropic.auth0.com
 DOMAIN,anthropic-com.ghost.io
-    
-# 监控和遥测
+
+# --- 监控 / 遥测（通用第三方服务，如误带其它站点流量可按需注释）---
 DOMAIN-SUFFIX,sentry.io
 DOMAIN-SUFFIX,statsigapi.net
 DOMAIN,browser-intake-us5-datadoghq.com
 DOMAIN-KEYWORD,datadog
 DOMAIN-KEYWORD,sift
 
-# 客服 / 第三方 widget
+# --- 客服 / 第三方 Widget ---
 DOMAIN-SUFFIX,intercom.io
 DOMAIN-SUFFIX,intercomcdn.com
 DOMAIN,cdn.usefathom.com
 
-# IP 段 / ASN 兜底
+# --- IP 段 / ASN 兜底（不触发 DNS）---
 IP-CIDR,160.79.104.0/21,no-resolve
 IP-CIDR6,2607:6bc0::/32,no-resolve
 IP-ASN,399358,no-resolve

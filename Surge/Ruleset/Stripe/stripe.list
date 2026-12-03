@@ -1,5 +1,13 @@
-DOMAIN-SUFFIX,link.com
-DOMAIN-SUFFIX,stripe-terminal-local-reader.net
+# =====================================================================
+# Stripe 专属分流规则（目标策略：Stripe）
+# 建议：绑定固定干净节点或落地节点，避免支付风控
+# =====================================================================
+
+# --- 核心域名 ---
 DOMAIN-SUFFIX,stripe.com
 DOMAIN-SUFFIX,stripe.network
+DOMAIN-SUFFIX,link.com
+
+# --- CDN / 终端设备 ---
 DOMAIN-SUFFIX,stripecdn.com
+DOMAIN-SUFFIX,stripe-terminal-local-reader.net
