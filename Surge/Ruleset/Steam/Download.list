@@ -1,0 +1,9 @@
+# Generated from Steam/rules.json; run python Steam/generate.py.
+DOMAIN-SUFFIX,steamcontent.com
+DOMAIN-SUFFIX,dl.steam.clngaa.com
+DOMAIN-SUFFIX,st.dl.bscstorage.net
+DOMAIN-SUFFIX,st.dl.eccdnx.com
+DOMAIN-SUFFIX,st.dl.pinyuncloud.com
+DOMAIN,lv.queniujq.cn
+DOMAIN,xz.pphimalayanrt.com
+DOMAIN,steamcdn-a.akamaihd.net

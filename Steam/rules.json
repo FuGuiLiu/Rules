@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "service": [
+    "DOMAIN-SUFFIX,steampowered.com",
+    "DOMAIN-SUFFIX,steamcommunity.com",
+    "DOMAIN-SUFFIX,steamstatic.com",
+    "DOMAIN-SUFFIX,steam-chat.com",
+    "DOMAIN-SUFFIX,steamgames.com",
+    "DOMAIN-SUFFIX,steamusercontent.com",
+    "DOMAIN-SUFFIX,steam.tv",
+    "DOMAIN-SUFFIX,s.team",
+    "DOMAIN,steambroadcast.akamaized.net",
+    "DOMAIN,steamcommunity-a.akamaihd.net",
+    "DOMAIN,steammobile.akamaized.net",
+    "DOMAIN,steamstore-a.akamaihd.net",
+    "DOMAIN,steamusercontent-a.akamaihd.net",
+    "DOMAIN,steamuserimages-a.akamaihd.net",
+    "DOMAIN,steamvideo-a.akamaihd.net",
+    "DOMAIN,steamsupport.valvesoftware.com"
+  ],
+  "download": [
+    "DOMAIN-SUFFIX,steamcontent.com",
+    "DOMAIN-SUFFIX,dl.steam.clngaa.com",
+    "DOMAIN-SUFFIX,st.dl.bscstorage.net",
+    "DOMAIN-SUFFIX,st.dl.eccdnx.com",
+    "DOMAIN-SUFFIX,st.dl.pinyuncloud.com",
+    "DOMAIN,lv.queniujq.cn",
+    "DOMAIN,xz.pphimalayanrt.com",
+    "DOMAIN,steamcdn-a.akamaihd.net"
+  ],
+  "connection": [
+    "DOMAIN-SUFFIX,cm.steampowered.com",
+    "DOMAIN-SUFFIX,steamserver.net"
+  ]
+}

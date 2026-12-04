@@ -1,0 +1,4 @@
+# Generated from Steam/rules.json; run python Steam/generate.py.
+payload:
+  - DOMAIN-SUFFIX,cm.steampowered.com
+  - DOMAIN-SUFFIX,steamserver.net
