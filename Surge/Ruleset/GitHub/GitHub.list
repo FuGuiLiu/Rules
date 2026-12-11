@@ -1,6 +1,6 @@
 # Generated from Groups/manifests; run python Groups/generate.py.
 # =====================================================================
-# GitHub 纯净专属分流规则（剔除 npmjs 与宽泛 keyword；Copilot 归入 AI工具 且位于 GitHub 之前）
+# GitHub 纯净专属分流规则（剔除 npmjs 与宽泛 keyword；Copilot 归入 其它AI工具 且位于 GitHub 之前）
 # 纯非 IP 域名规则，策略在主配置 RULE-SET 后指定
 # =====================================================================
 

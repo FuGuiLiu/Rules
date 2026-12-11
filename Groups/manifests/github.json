@@ -1,7 +1,7 @@
 {
   "version": 1,
   "name": "GitHub",
-  "title": "GitHub 纯净专属分流规则（剔除 npmjs 与宽泛 keyword；Copilot 归入 AI工具 且位于 GitHub 之前）",
+  "title": "GitHub 纯净专属分流规则（剔除 npmjs 与宽泛 keyword；Copilot 归入 其它AI工具 且位于 GitHub 之前）",
   "sections": {
     "core": {
       "label": "GitHub 核心与关联域名",

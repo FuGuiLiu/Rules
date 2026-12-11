@@ -30,5 +30,5 @@ python -B -m unittest discover -s Groups/tests -v
 ## 自动化安全防线（`Groups/tests/test_rules.py`）
 
 1. **禁止共享/误伤根域**：黑名单硬性拦阻 `aliyuncs.com`、`alicdn.com`、`alipay.com`、`icbc.com.cn`、`bankofchina.com`、`pingan.com`、`cloudflare.com`、`cloudfront.net`、`amazonaws.com`、`npmjs.org`、`appsflayer.com`、`appsflyersdk.com`、`crashlytics.com`、`tenor.com`、`ip-api.com`、`firebaseinstallations.googleapis.com` 等。
-2. **全仓零意外重叠**：仅允许 2 条经审查的 Copilot 精确子域优先于 `GitHub` 后缀（并由 `Resources` 的 `check-configs.py` 强制校验 `AI工具` 位于 `GitHub` 之前），其余与 `Meta`、`Steam`、`Claude`、`OpenAI`、`Bybit`、`Stripe`、`Custom` 全量零重叠。
+2. **全仓零意外重叠**：仅允许 2 条经审查的 Copilot 精确子域优先于 `GitHub` 后缀（并由 `Resources` 的 `check-configs.py` 强制校验 `其它AI工具` 位于 `GitHub` 之前），其余与 `Meta`、`Steam`、`Claude`、`OpenAI`、`Bybit`、`Stripe`、`Custom` 全量零重叠。
 3. **非 IP / IP 严格分离**：域名文件保证 0 条 IP/ASN；所有 IP 文件保证公网单播 + Surge `,no-resolve`。
