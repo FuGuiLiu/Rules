@@ -24,7 +24,8 @@
 | 4 | `Surge/Ruleset/OpenAI/openai.list` | `ChatGPT` | OpenAI / ChatGPT 专属分流（已剥离 `stripe.com` 防冲突） |
 | 5 | `Surge/Ruleset/Bybit/bybit.list` | `Bybit` | Bybit 专属分流（固定落地防风控） |
 | 6 | `Surge/Ruleset/Stripe/stripe.list` | `Stripe` | Stripe 支付专属分流（固定落地防风控） |
-| 7 | `Surge/Ruleset/Custom/Proxy.list` | `自定义代理` | 个人强制代理（置于分应用后、国内直连前，专治漏网域名） |
+| 7 | `Surge/Ruleset/Meta/Meta.list` / `MetaIP.list` | `Meta` | Meta 全家桶专属分流（Meta AI / Muse、Facebook、Instagram、Threads、WhatsApp、Messenger、Oculus） |
+| 8 | `Surge/Ruleset/Custom/Proxy.list` | `自定义代理` | 个人强制代理（置于分应用后、国内直连前，专治漏网域名） |
 
 > 注：`Claude`、`OpenAI`、`Bybit`、`Stripe` 保留原有路径以兼容已有设备引用。
 
@@ -42,6 +43,8 @@ RULE-SET,https://raw.githubusercontent.com/FuGuiLiu/Rules/refs/heads/master/Surg
 RULE-SET,https://raw.githubusercontent.com/FuGuiLiu/Rules/refs/heads/master/Surge/Ruleset/OpenAI/openai.list,ChatGPT
 RULE-SET,https://raw.githubusercontent.com/FuGuiLiu/Rules/refs/heads/master/Surge/Ruleset/Bybit/bybit.list,Bybit
 RULE-SET,https://raw.githubusercontent.com/FuGuiLiu/Rules/refs/heads/master/Surge/Ruleset/Stripe/stripe.list,Stripe
+RULE-SET,https://raw.githubusercontent.com/FuGuiLiu/Rules/refs/heads/master/Surge/Ruleset/Meta/Meta.list,Meta
+RULE-SET,https://raw.githubusercontent.com/FuGuiLiu/Rules/refs/heads/master/Surge/Ruleset/Meta/MetaIP.list,Meta,no-resolve
 
 # 个人强制代理（置于分应用规则之后、国内直连规则之前）
 RULE-SET,https://raw.githubusercontent.com/FuGuiLiu/Rules/refs/heads/master/Surge/Ruleset/Custom/Proxy.list,自定义代理
