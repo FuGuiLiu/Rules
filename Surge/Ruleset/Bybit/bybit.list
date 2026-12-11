@@ -1,16 +1,23 @@
+# Generated from Groups/manifests; run python Groups/generate.py.
 # =====================================================================
-# Bybit 专属分流规则（目标策略：Bybit）
-# 建议：绑定固定干净节点或落地节点，避免频繁换 IP 触发风控
+# Bybit 专属分流规则（含 Bybit Global 与 Bybit EU / NL / KZ / TR 完整域，双端一致）
+# 纯非 IP 域名规则，策略在主配置 RULE-SET 后指定
 # =====================================================================
 
-# --- 核心主站 ---
+# --- Bybit Global 与区域主站（含 Bybit EU / NL） ---
 DOMAIN-SUFFIX,bybit.com
+DOMAIN-SUFFIX,bybit.eu
+DOMAIN-SUFFIX,bybit.nl
 DOMAIN-SUFFIX,bybit.biz
 DOMAIN-SUFFIX,bybit.cloud
+DOMAIN-SUFFIX,bybit.kz
+DOMAIN-SUFFIX,bybit.org
+DOMAIN-SUFFIX,bybit.tr
+DOMAIN-SUFFIX,bybitgeorgia.ge
 DOMAIN-SUFFIX,bybit-global.com
 DOMAIN-SUFFIX,bybitglobal.com
 
-# --- API / App / 关联域名 ---
+# --- Bybit API / App / 静态资源 / 客服 ---
 DOMAIN-SUFFIX,byapis.com
 DOMAIN-SUFFIX,byapps.net
 DOMAIN-SUFFIX,byabcde.com
@@ -20,6 +27,4 @@ DOMAIN-SUFFIX,bycsi.com
 DOMAIN-SUFFIX,byd3c3.com
 DOMAIN-SUFFIX,bymj.io
 DOMAIN-SUFFIX,bytick.com
-
-# --- 客服支持 ---
 DOMAIN,bybit.ada.support

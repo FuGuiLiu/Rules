@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "name": "Bybit",
+  "surge_path": "Surge/Ruleset/Bybit/bybit.list",
+  "title": "Bybit 专属分流规则（含 Bybit Global 与 Bybit EU / NL / KZ / TR 完整域，双端一致）",
+  "sections": {
+    "core": {
+      "label": "Bybit Global 与区域主站（含 Bybit EU / NL）",
+      "rules": [
+        "DOMAIN-SUFFIX,bybit.com",
+        "DOMAIN-SUFFIX,bybit.eu",
+        "DOMAIN-SUFFIX,bybit.nl",
+        "DOMAIN-SUFFIX,bybit.biz",
+        "DOMAIN-SUFFIX,bybit.cloud",
+        "DOMAIN-SUFFIX,bybit.kz",
+        "DOMAIN-SUFFIX,bybit.org",
+        "DOMAIN-SUFFIX,bybit.tr",
+        "DOMAIN-SUFFIX,bybitgeorgia.ge",
+        "DOMAIN-SUFFIX,bybit-global.com",
+        "DOMAIN-SUFFIX,bybitglobal.com"
+      ]
+    },
+    "api_support": {
+      "label": "Bybit API / App / 静态资源 / 客服",
+      "rules": [
+        "DOMAIN-SUFFIX,byapis.com",
+        "DOMAIN-SUFFIX,byapps.net",
+        "DOMAIN-SUFFIX,byabcde.com",
+        "DOMAIN-SUFFIX,bybdc6.com",
+        "DOMAIN-SUFFIX,bycbe.com",
+        "DOMAIN-SUFFIX,bycsi.com",
+        "DOMAIN-SUFFIX,byd3c3.com",
+        "DOMAIN-SUFFIX,bymj.io",
+        "DOMAIN-SUFFIX,bytick.com",
+        "DOMAIN,bybit.ada.support"
+      ]
+    }
+  }
+}

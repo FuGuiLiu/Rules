@@ -74,9 +74,25 @@ class GroupRulesSafetyTests(unittest.TestCase):
                 'longbridge.hk', 'api.lbkrs.com', 'www.interactivebrokers.com.hk',
                 'www.ibkr.com', 'www.itiger.com', 'client.schwab.com', 'www.hstong.com', 'www.webull.com',
             ],
+            'EUFinance': [
+                'n26.com', 'app.n26.com', 'cdn.number26.de', 'n26.my.site.com',
+                'www.americanexpress.de', 'www.americanexpress.com', 'www.aexp-static.com',
+                'myfin.bg', 'neverless.com',
+            ],
             'Wallet': [
                 'wise.com', 'transferwise.com', 'www.revolut.com', 'internet.ocbc.com',
-                'n26.com', 'www.redotpay.com', 'infini.money', 'pokepay.cc', 'www.payoneer.com',
+                'monzo.com', 'monzo.me', 'www.ifastgb.com', 'www.ifastglobalbank.com',
+                'api.ifast-azure.com', 'dtcpay.com', 'web3.bitget.com', 'bitkeep.com',
+                'web3.bgw.live', 'dash.pokepay.com', 'app.pokepay.cc',
+                'www.redotpay.com', 'infini.money', 'www.payoneer.com',
+            ],
+            'RegionalWallet': [
+                'www.touchngo.com.my', 'www.tngdigital.com.my',
+                'gopay.co.id', 'gopay-website.al-gp-id-p.cdn.gtflabs.io', 'www.gojek.com',
+                'chippercash.com', 'www.chipper.ai', 'www.mypaga.com', 'www.paga.com',
+            ],
+            'USCrypto': [
+                'www.coinbase.com', 'api.coinbase.com', 'www.kraken.com', 'www.krak.app', 'payward.com',
             ],
             'Binance': [
                 'www.binance.com', 'api.binance.com', 'www.binance.us', 'www.binancezh.cc',
@@ -84,6 +100,9 @@ class GroupRulesSafetyTests(unittest.TestCase):
             ],
             'OKX': [
                 'www.okx.com', 'www.okex.com', 'okx.ac', 'okx-dns.com', 'www.oklink.com', 'www.xlayer.tech',
+            ],
+            'Bybit': [
+                'www.bybit.com', 'www.bybit.eu', 'www.bybit.nl', 'api.bytick.com', 'bybit.ada.support',
             ],
             'Gemini': [
                 'gemini.google.com', 'aistudio.google.com', 'ai.studio',
@@ -131,7 +150,7 @@ class GroupRulesSafetyTests(unittest.TestCase):
             'www.google.com', 'mail.google.com', 'www.youtube.com', 'www.apple.com',
             'store.steampowered.com', 'steamcommunity.com', 'cache1.steamcontent.com',
             'api.openai.com', 'claude.ai', 'www.facebook.com', 'muse.ai',
-            'js.stripe.com', 'www.bybit.com',
+            'js.stripe.com', 'www.gopay.com', 'www.tng.asia',
         ]
         for host in must_not:
             self.assertEqual(self.match_any_group(host), [], f'Unexpected match for {host}: {self.match_any_group(host)}')
@@ -144,7 +163,6 @@ class GroupRulesSafetyTests(unittest.TestCase):
             ROOT / 'Surge/Ruleset/Steam/Connection.list',
             ROOT / 'Surge/Ruleset/Claude/anthropic.list',
             ROOT / 'Surge/Ruleset/OpenAI/openai.list',
-            ROOT / 'Surge/Ruleset/Bybit/bybit.list',
             ROOT / 'Surge/Ruleset/Stripe/stripe.list',
             ROOT / 'Surge/Ruleset/Custom/Direct.list',
             ROOT / 'Surge/Ruleset/Custom/Reject.list',

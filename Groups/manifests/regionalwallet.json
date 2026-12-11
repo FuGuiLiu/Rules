@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "name": "RegionalWallet",
+  "title": "区域电子钱包专属分流规则（马来西亚 TnG eWallet / 印尼 GoPay / 尼日利亚 Chipper Cash & Paga）",
+  "sections": {
+    "tng_my": {
+      "label": "马来西亚 Touch 'n Go eWallet",
+      "rules": [
+        "DOMAIN-SUFFIX,touchngo.com.my",
+        "DOMAIN-SUFFIX,tngdigital.com.my"
+      ]
+    },
+    "gopay_id": {
+      "label": "印尼 GoPay / GoTo Financial（区分捷克 gopay.com）",
+      "rules": [
+        "DOMAIN-SUFFIX,gopay.co.id",
+        "DOMAIN-SUFFIX,gtflabs.io",
+        "DOMAIN-SUFFIX,gojek.com"
+      ]
+    },
+    "africa_wallets": {
+      "label": "尼日利亚 / 非洲钱包（Chipper Cash / Paga）",
+      "rules": [
+        "DOMAIN-SUFFIX,chippercash.com",
+        "DOMAIN-SUFFIX,chipper.ai",
+        "DOMAIN,chippercash.app.link",
+        "DOMAIN-SUFFIX,mypaga.com",
+        "DOMAIN-SUFFIX,paga.com"
+      ]
+    }
+  }
+}

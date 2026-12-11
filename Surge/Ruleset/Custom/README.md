@@ -22,22 +22,25 @@
 | 2 | `Surge/Ruleset/Custom/Reject.list` | `REJECT` | 个人强制拦截（反诈、银行上报、自定义屏蔽） |
 | 3 | `Surge/Ruleset/Claude/anthropic.list` | `Anthropic` | Claude / Anthropic 专属分流（固定落地防风控） |
 | 4 | `Surge/Ruleset/OpenAI/openai.list` | `ChatGPT` | OpenAI / ChatGPT 专属分流（已剥离 `stripe.com` 防冲突） |
-| 5 | `Surge/Ruleset/Bybit/bybit.list` | `Bybit` | Bybit 专属分流（固定落地防风控） |
+| 5 | `Surge/Ruleset/Bybit/bybit.list` | `Bybit` | Bybit Global + Bybit EU 专属分流（固定落地防风控） |
 | 6 | `Surge/Ruleset/Stripe/stripe.list` | `Stripe` | Stripe 支付专属分流（固定落地防风控） |
 | 7 | `Surge/Ruleset/Meta/Meta.list` / `MetaIP.list` | `Meta` | Meta 全家桶专属分流（Meta AI / Muse、Facebook、Instagram、Threads、WhatsApp、Messenger、Oculus） |
 | 8 | `Surge/Ruleset/HKBank/HKBank.list` / `HKBankIP.list` | `香港银行` | 香港银行与支付宝HK（默认直连，可按需切代理/香港/`REJECT`） |
 | 9 | `Surge/Ruleset/Broker/Broker.list` | `港美股券商` | 富途 / 长桥 / IBKR / 老虎 / 嘉信等券商分流 |
-| 10 | `Surge/Ruleset/Wallet/Wallet.list` | `跨境钱包` | Wise / Revolut / OCBC / N26 / 虚拟卡分流 |
-| 11 | `Surge/Ruleset/Binance/Binance.list` | `Binance` | 币安完整官方域（剔除 `appsflayer.com` 等噪音） |
-| 12 | `Surge/Ruleset/OKX/OKX.list` | `OKX` | OKX 完整官方域（双端同步） |
-| 13 | `Surge/Ruleset/Gemini/Gemini.list` | `Gemini` | Gemini / AI Studio / Antigravity / NotebookLM（置于 Google 前） |
-| 14 | `Surge/Ruleset/AITools/AITools.list` | `其它AI工具` | Perplexity / Cursor / Windsurf / Copilot / HuggingFace / OpenRouter / Kiro 等 |
-| 15 | `Surge/Ruleset/GitHub/GitHub.list` | `GitHub` | 纯 GitHub 生态（剥离 npmjs 与宽泛 keyword） |
-| 16 | `Surge/Ruleset/X/X.list` | `X` | X (Twitter) + Grok / xAI 双端统一分流 |
-| 17 | `Surge/Ruleset/Ecommerce/Ecommerce.list` | `跨境电商` | Amazon 全球零售 + eBay（严禁劫持 AWS） |
-| 18 | `Surge/Ruleset/GamePlatform/GamePlatform.list` | `游戏平台` | Epic / Blizzard / Nintendo / PSN / Xbox / EA / Riot（排除 Steam） |
-| 19 | `Surge/Ruleset/Talkatone/Talkatone.list` / `TalkatoneIP.list` | `Talkatone` | 纯净 Talkatone 专属域名与 IP（绝不误伤 Firebase / Tenor） |
-| 20 | `Surge/Ruleset/Custom/Proxy.list` | `自定义代理` | 个人强制代理（置于分应用后、国内直连前，专治漏网域名） |
+| 10 | `Surge/Ruleset/EUFinance/EUFinance.list` | `欧区金融` | N26 / Amex DE / MyFin / Neverless（专绑德/欧节点） |
+| 11 | `Surge/Ruleset/Wallet/Wallet.list` | `跨境钱包` | Wise / Revolut / Monzo / iFAST GB / OCBC / dtcpay / Bitget Wallet / PokePay 等 |
+| 12 | `Surge/Ruleset/RegionalWallet/RegionalWallet.list` | `区域钱包` | 马来西亚 TnG eWallet / 印尼 GoPay / 尼日利亚 Chipper Cash & Paga |
+| 13 | `Surge/Ruleset/USCrypto/USCrypto.list` | `欧美交易所` | Coinbase / Kraken（欧美合规交易所） |
+| 14 | `Surge/Ruleset/Binance/Binance.list` | `Binance` | 币安完整官方域（剔除 `appsflayer.com` 等噪音） |
+| 15 | `Surge/Ruleset/OKX/OKX.list` | `OKX` | OKX 完整官方域（双端同步） |
+| 16 | `Surge/Ruleset/Gemini/Gemini.list` | `Gemini` | Gemini / AI Studio / Antigravity / NotebookLM（置于 Google 前） |
+| 17 | `Surge/Ruleset/AITools/AITools.list` | `其它AI工具` | Perplexity / Cursor / Windsurf / Copilot / HuggingFace / OpenRouter / Kiro 等 |
+| 18 | `Surge/Ruleset/GitHub/GitHub.list` | `GitHub` | 纯 GitHub 生态（剥离 npmjs 与宽泛 keyword） |
+| 19 | `Surge/Ruleset/X/X.list` | `X` | X (Twitter) + Grok / xAI 双端统一分流 |
+| 20 | `Surge/Ruleset/Ecommerce/Ecommerce.list` | `跨境电商` | Amazon 全球零售 + eBay（严禁劫持 AWS） |
+| 21 | `Surge/Ruleset/GamePlatform/GamePlatform.list` | `游戏平台` | Epic / Blizzard / Nintendo / PSN / Xbox / EA / Riot（排除 Steam） |
+| 22 | `Surge/Ruleset/Talkatone/Talkatone.list` / `TalkatoneIP.list` | `Talkatone` | 纯净 Talkatone 专属域名与 IP（绝不误伤 Firebase / Tenor） |
+| 23 | `Surge/Ruleset/Custom/Proxy.list` | `自定义代理` | 个人强制代理（置于分应用后、国内直连前，专治漏网域名） |
 
 > 注：`Claude`、`OpenAI`、`Bybit`、`Stripe` 保留原有路径以兼容已有设备引用。
 

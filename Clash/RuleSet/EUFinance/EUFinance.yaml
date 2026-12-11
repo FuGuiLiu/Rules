@@ -1,0 +1,20 @@
+# Generated from Groups/manifests; run python Groups/generate.py.
+# 欧区金融专属分流规则（N26 / Amex DE / MyFin / Neverless，建议锁定德国/欧盟干净节点）
+# 纯非 IP 域名规则（零 IP / 零 ASN，避免触发本地 DNS 解析）
+payload:
+  # N26 德国数字银行
+  - DOMAIN-SUFFIX,n26.com
+  - DOMAIN-SUFFIX,tech26.de
+  - DOMAIN-SUFFIX,number26.de
+  - DOMAIN,n26.my.site.com
+  - DOMAIN-SUFFIX,n26.kontenwechsel.de
+  - DOMAIN,n26-eu.c2nwa3.net
+  # American Express DE（德国运通及核心运通域）
+  - DOMAIN-SUFFIX,americanexpress.de
+  - DOMAIN-SUFFIX,americanexpress.com
+  - DOMAIN-SUFFIX,aexp.com
+  - DOMAIN-SUFFIX,aexp-static.com
+  - DOMAIN-SUFFIX,amex.com
+  # MyFin (BG/EU) & Neverless (EU MiCA)
+  - DOMAIN-SUFFIX,myfin.bg
+  - DOMAIN-SUFFIX,neverless.com

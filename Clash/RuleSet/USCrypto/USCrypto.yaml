@@ -1,0 +1,16 @@
+# Generated from Groups/manifests; run python Groups/generate.py.
+# 欧美合规交易所专属分流规则（Coinbase / Kraken，与禁美交易所彻底隔离）
+# 纯非 IP 域名规则（零 IP / 零 ASN，避免触发本地 DNS 解析）
+payload:
+  # Coinbase
+  - DOMAIN-SUFFIX,coinbase.com
+  - DOMAIN-SUFFIX,coinbase.pro
+  - DOMAIN-SUFFIX,cbhq.net
+  - DOMAIN-SUFFIX,cb-static.com
+  - DOMAIN-SUFFIX,coinbase-corp.com
+  - DOMAIN-SUFFIX,coinbase.dev
+  # Kraken（含 Krak 支付与母公司 Payward）
+  - DOMAIN-SUFFIX,kraken.com
+  - DOMAIN-SUFFIX,kraken.onl
+  - DOMAIN-SUFFIX,krak.app
+  - DOMAIN-SUFFIX,payward.com

@@ -1,5 +1,5 @@
 # Generated from Groups/manifests; run python Groups/generate.py.
-# 跨境钱包 / 海外数字银行专属分流规则（Wise / Revolut / OCBC / N26 / 虚拟卡等）
+# 跨境钱包 / 海外数字银行专属分流规则（Wise / Revolut / Monzo / iFAST GB / OCBC / dtcpay / Bitget Wallet / PokePay 等）
 # 纯非 IP 域名规则（零 IP / 零 ASN，避免触发本地 DNS 解析）
 payload:
   # Wise (TransferWise)
@@ -11,30 +11,50 @@ payload:
   - DOMAIN-SUFFIX,revolut.com
   - DOMAIN-SUFFIX,revolut.me
   - DOMAIN-SUFFIX,revolut.codes
-  # 新加坡华侨银行 OCBC（精准隔离香港 ocbc.com.hk）
+  # 英国数字银行（Monzo / iFAST Global Bank / Starling）
+  - DOMAIN-SUFFIX,monzo.com
+  - DOMAIN-SUFFIX,monzo.me
+  - DOMAIN-SUFFIX,starlingbank.com
+  - DOMAIN-SUFFIX,ifastgb.com
+  - DOMAIN-SUFFIX,ifastglobalbank.com
+  - DOMAIN-SUFFIX,ifastcorp.com
+  - DOMAIN-SUFFIX,ifast-azure.com
+  - DOMAIN-SUFFIX,fsm.global
+  - DOMAIN-SUFFIX,fundsupermart.com
+  # 新加坡华侨银行 OCBC & dtcpay（精准隔离香港 ocbc.com.hk）
   - DOMAIN-SUFFIX,ocbc.com
   - DOMAIN-SUFFIX,iocbc.com
   - DOMAIN-SUFFIX,bankofsingapore.com
   - DOMAIN-SUFFIX,ocbc.com.my
-  # 欧美数字银行与跨境收款（N26 / Monzo / iFAST / Payoneer / Airwallex / Mercury）
-  - DOMAIN-SUFFIX,n26.com
-  - DOMAIN-SUFFIX,tech26.de
-  - DOMAIN-SUFFIX,number26.de
-  - DOMAIN-SUFFIX,monzo.com
-  - DOMAIN-SUFFIX,starlingbank.com
-  - DOMAIN-SUFFIX,ifastgb.com
-  - DOMAIN-SUFFIX,ifastcorp.com
+  - DOMAIN-SUFFIX,dtcpay.com
+  # 跨境收款与美区数字银行（Payoneer / Airwallex / Mercury / Relay / Chime / SoFi）
   - DOMAIN-SUFFIX,payoneer.com
   - DOMAIN-SUFFIX,airwallex.com
   - DOMAIN-SUFFIX,mercury.com
   - DOMAIN-SUFFIX,relayfi.com
   - DOMAIN-SUFFIX,chime.com
   - DOMAIN-SUFFIX,sofi.com
-  # 常用虚拟卡 / U卡（RedotPay / Infini / PokePay / OneKey / WildCard 等）
+  # Bitget Wallet（原 BitKeep，含实测 web3.bgw.live 与 CDN 域）
+  - DOMAIN-SUFFIX,bitget.com
+  - DOMAIN-SUFFIX,bitget.cloud
+  - DOMAIN-SUFFIX,bitget.site
+  - DOMAIN-SUFFIX,bitgetpro.site
+  - DOMAIN-SUFFIX,bitgetstatic.com
+  - DOMAIN-SUFFIX,bitkeep.com
+  - DOMAIN-SUFFIX,bitkeep.fun
+  - DOMAIN-SUFFIX,bitkeep.io
+  - DOMAIN-SUFFIX,bitkeep.me
+  - DOMAIN-SUFFIX,bitkeep.page
+  - DOMAIN-SUFFIX,bitkeep.vip
+  - DOMAIN-SUFFIX,bgw.live
+  - DOMAIN-SUFFIX,bjxnyj.com
+  - DOMAIN-SUFFIX,jjdsn.site
+  - DOMAIN-SUFFIX,jjdsn.vip
+  # 常用虚拟卡 / U卡（PokePay / RedotPay / Infini / OneKey / WildCard 等）
+  - DOMAIN-SUFFIX,pokepay.cc
+  - DOMAIN-SUFFIX,pokepay.com
   - DOMAIN-SUFFIX,redotpay.com
   - DOMAIN-SUFFIX,infini.money
-  - DOMAIN-SUFFIX,pokepay.cc
-  - DOMAIN-SUFFIX,pokepay.io
   - DOMAIN-SUFFIX,onekey.so
   - DOMAIN-SUFFIX,onekey.card
   - DOMAIN-SUFFIX,depay.one

@@ -11,9 +11,13 @@ MANIFEST_DIR = Path(__file__).resolve().parent / 'manifests'
 MANIFEST_FILES = (
     'hkbank.json',
     'broker.json',
+    'eufinance.json',
     'wallet.json',
+    'regionalwallet.json',
+    'uscrypto.json',
     'binance.json',
     'okx.json',
+    'bybit.json',
     'gemini.json',
     'aitools.json',
     'github.json',
@@ -194,7 +198,8 @@ def render_outputs(manifests, root=ROOT):
                 clash_lines.append(f'  - {rule}\n')
                 surge_lines.append(f'{rule}\n')
         outputs[Path(f'Clash/RuleSet/{name}/{name}.yaml')] = ''.join(clash_lines)
-        outputs[Path(f'Surge/Ruleset/{name}/{name}.list')] = ''.join(surge_lines)
+        surge_rel = Path(data.get('surge_path', f'Surge/Ruleset/{name}/{name}.list'))
+        outputs[surge_rel] = ''.join(surge_lines)
 
         cidrs = data.get('ipcidr', [])
         if cidrs:
