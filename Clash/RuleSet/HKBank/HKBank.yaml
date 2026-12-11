@@ -33,8 +33,6 @@ payload:
   - DOMAIN-SUFFIX,cloud.hsbc
   - DOMAIN-SUFFIX,vv1865.com
   - DOMAIN,hsbc.edge.sdk.awswaf.com
-  - DOMAIN,c-hsbc.lytics.io
-  - DOMAIN,log-58144bf0.we-stats.com
   # 大象银行 EleBank（原天星银行 Airstar Bank）
   - DOMAIN-SUFFIX,elebank.com
   - DOMAIN-SUFFIX,airstarbank.com
@@ -45,7 +43,6 @@ payload:
   - DOMAIN-SUFFIX,antbank.hk
   - DOMAIN-SUFFIX,antbank.com.hk
   - DOMAIN,antbank-cdn.marmot-cloud.com
-  - DOMAIN,ant-hkbank-linkd.cn-hongkong.log.aliyuncs.com
   - DOMAIN-SUFFIX,alipayhk.com
   - DOMAIN-SUFFIX,alipay.hk
   - DOMAIN-SUFFIX,alipayhk.co

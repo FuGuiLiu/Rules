@@ -51,9 +51,7 @@
         "DOMAIN-SUFFIX,hsbcnet.com",
         "DOMAIN-SUFFIX,cloud.hsbc",
         "DOMAIN-SUFFIX,vv1865.com",
-        "DOMAIN,hsbc.edge.sdk.awswaf.com",
-        "DOMAIN,c-hsbc.lytics.io",
-        "DOMAIN,log-58144bf0.we-stats.com"
+        "DOMAIN,hsbc.edge.sdk.awswaf.com"
       ]
     },
     "elebank": {
@@ -76,7 +74,6 @@
         "DOMAIN-SUFFIX,antbank.hk",
         "DOMAIN-SUFFIX,antbank.com.hk",
         "DOMAIN,antbank-cdn.marmot-cloud.com",
-        "DOMAIN,ant-hkbank-linkd.cn-hongkong.log.aliyuncs.com",
         "DOMAIN-SUFFIX,alipayhk.com",
         "DOMAIN-SUFFIX,alipay.hk",
         "DOMAIN-SUFFIX,alipayhk.co",

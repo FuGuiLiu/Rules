@@ -90,7 +90,6 @@ payload:
   - DOMAIN-SUFFIX,facebookwork.com
   - DOMAIN-SUFFIX,fbworkmail.com
   - DOMAIN-SUFFIX,workplaceusecases.com
-  - DOMAIN-SUFFIX,conversionsapigateway.com
   # Messenger
   - DOMAIN-SUFFIX,messenger.com
   - DOMAIN-SUFFIX,m.me

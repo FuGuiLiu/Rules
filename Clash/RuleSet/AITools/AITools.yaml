@@ -8,7 +8,7 @@ payload:
   - DOMAIN-SUFFIX,pplx.ai
   - DOMAIN,ppl-ai-file-upload.s3.amazonaws.com
   - DOMAIN,pplx-res.cloudinary.com
-  # AI 编程 IDE（Cursor / Windsurf / Codeium / Kiro / v0 / Lovable / Bolt）
+  # AI 编程 IDE（Cursor / Windsurf / Codeium / Kiro / GitHub Copilot / v0 / Lovable / Bolt）
   - DOMAIN-SUFFIX,cursor.com
   - DOMAIN-SUFFIX,cursor.sh
   - DOMAIN-SUFFIX,cursorapi.com
@@ -19,6 +19,11 @@ payload:
   - DOMAIN-SUFFIX,codeium.com
   - DOMAIN-SUFFIX,codeiumdata.com
   - DOMAIN-SUFFIX,kiro.dev
+  - DOMAIN-SUFFIX,githubcopilot.com
+  - DOMAIN,copilot-proxy.githubusercontent.com
+  - DOMAIN,copilot-workspace.githubnext.com
+  - DOMAIN,production-copilot-host-westus.webpubsub.azure.com
+  - DOMAIN,copilotprodattachments.blob.core.windows.net
   - DOMAIN-SUFFIX,v0.dev
   - DOMAIN-SUFFIX,v0.app
   - DOMAIN-SUFFIX,lovable.dev

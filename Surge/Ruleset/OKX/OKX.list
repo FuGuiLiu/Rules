@@ -1,0 +1,17 @@
+# Generated from Groups/manifests; run python Groups/generate.py.
+# =====================================================================
+# OKX 欧易专属分流规则（同步 v2fly/okx 官方完整域，双端一致防风控）
+# 纯非 IP 域名规则，策略在主配置 RULE-SET 后指定
+# =====================================================================
+
+# --- OKX 主站 / 镜像 / X Layer / OKLink ---
+DOMAIN-SUFFIX,okx.com
+DOMAIN-SUFFIX,okex.com
+DOMAIN-SUFFIX,okx.ac
+DOMAIN-SUFFIX,okx.cab
+DOMAIN-SUFFIX,okx-dns.com
+DOMAIN-SUFFIX,okx-dns1.com
+DOMAIN-SUFFIX,okx-dns2.com
+DOMAIN-SUFFIX,okx.com.cdn.cloudflare.net
+DOMAIN-SUFFIX,xlayer.tech
+DOMAIN-SUFFIX,oklink.com

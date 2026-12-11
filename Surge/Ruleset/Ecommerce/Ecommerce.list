@@ -30,7 +30,6 @@ DOMAIN-SUFFIX,amzn.com
 DOMAIN-SUFFIX,media-amazon.com
 DOMAIN-SUFFIX,images-amazon.com
 DOMAIN-SUFFIX,ssl-images-amazon.com
-DOMAIN-SUFFIX,assoc-amazon.com
 DOMAIN-SUFFIX,amazonpay.com
 DOMAIN-SUFFIX,amazonpay.jp
 
@@ -52,4 +51,3 @@ DOMAIN-SUFFIX,ebayimg.com
 DOMAIN-SUFFIX,ebaycdn.net
 DOMAIN-SUFFIX,ebayinc.com
 DOMAIN-SUFFIX,ebaydesc.com
-DOMAIN-SUFFIX,ebayrtm.com

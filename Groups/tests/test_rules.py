@@ -55,26 +55,35 @@ class GroupRulesSafetyTests(unittest.TestCase):
         for host in must_match:
             self.assertTrue(self.match_group('HKBank', host), f'HKBank missed {host}')
 
-        # Mainland banks / Alipay / Global parent domains MUST NOT be hijacked by HKBank!
+        # Mainland banks / Alipay / Global parent domains / shadowed trackers MUST NOT match!
         must_not_match = [
             'www.icbc.com.cn', 'www.bankofchina.com', 'www.boc.cn', 'www.ccb.com',
             'www.abchina.com.cn', 'www.alipay.com', 'gw.alipayobjects.com',
             'www.pingan.com', 'www.hsbc.com', 'www.sc.com', 'internet.ocbc.com',
             'appsflyersdk.com', 'crashlytics.com', 'tealiumiq.com',
+            'c-hsbc.lytics.io', 'log-58144bf0.we-stats.com',
+            'ant-hkbank-linkd.cn-hongkong.log.aliyuncs.com',
         ]
         for host in must_not_match:
             self.assertFalse(self.match_group('HKBank', host), f'HKBank falsely captured {host}')
 
-    def test_broker_wallet_gemini_aitools_x_ecommerce_gameplatform_samples(self):
+    def test_all_other_groups_samples_and_copilot_precedence(self):
         samples = {
             'Broker': [
-                'www.futuhk.com', 'static.futunn.com', 'www.moomoo.com',
+                'www.futuhk.com', 'static.futunn.com', 'www.moomoo.com', 'futu.cn',
                 'longbridge.hk', 'api.lbkrs.com', 'www.interactivebrokers.com.hk',
                 'www.ibkr.com', 'www.itiger.com', 'client.schwab.com', 'www.hstong.com', 'www.webull.com',
             ],
             'Wallet': [
                 'wise.com', 'transferwise.com', 'www.revolut.com', 'internet.ocbc.com',
                 'n26.com', 'www.redotpay.com', 'infini.money', 'pokepay.cc', 'www.payoneer.com',
+            ],
+            'Binance': [
+                'www.binance.com', 'api.binance.com', 'www.binance.us', 'www.binancezh.cc',
+                'public.bnbstatic.com', 'www.saasexch.com', 'www.binancefuture.com',
+            ],
+            'OKX': [
+                'www.okx.com', 'www.okex.com', 'okx.ac', 'okx-dns.com', 'www.oklink.com', 'www.xlayer.tech',
             ],
             'Gemini': [
                 'gemini.google.com', 'aistudio.google.com', 'ai.studio',
@@ -83,10 +92,18 @@ class GroupRulesSafetyTests(unittest.TestCase):
             ],
             'AITools': [
                 'www.perplexity.ai', 'api.cursor.sh', 'www.cursor.com', 'windsurf.com',
-                'kiro.dev', 'huggingface.co', 'openrouter.ai', 'poe.com', 'manus.im',
+                'kiro.dev', 'api.githubcopilot.com', 'huggingface.co', 'openrouter.ai', 'poe.com', 'manus.im',
+            ],
+            'GitHub': [
+                'github.com', 'raw.githubusercontent.com', 'user.github.io', 'ghcr.io',
+                'github-cloud.s3.amazonaws.com', 'github-api.arkoselabs.com',
+                'productionresultssa0.blob.core.windows.net',
             ],
             'X': [
                 'x.com', 'twitter.com', 'pbs.twimg.com', 't.co', 'grok.com', 'api.x.ai',
+            ],
+            'Talkatone': [
+                'www.talkatone.com', 'vm.talkatone.com', 'tktn.at', 'tktn.be',
             ],
             'Ecommerce': [
                 'www.amazon.com', 'www.amazon.co.jp', 'm.media-amazon.com', 'www.ebay.com', 'i.ebayimg.com',
@@ -100,13 +117,21 @@ class GroupRulesSafetyTests(unittest.TestCase):
             for host in hosts:
                 self.assertEqual(self.match_any_group(host), [group], f'{host} matched {self.match_any_group(host)}')
 
-    def test_unrelated_shared_and_steam_hosts_never_match(self):
+        # Intentional first-match Copilot hosts overlap GitHub suffixes; AITools must run before GitHub.
+        for host in ('copilot-proxy.githubusercontent.com', 'copilot-workspace.githubnext.com'):
+            self.assertEqual(self.match_any_group(host), ['AITools', 'GitHub'])
+
+    def test_unrelated_shared_npm_firebase_and_steam_hosts_never_match(self):
         must_not = [
+            'registry.npmjs.org', 'www.npmjs.com', 'appsflayer.com',
+            'zftksc.launches.appsflyersdk.com', 'firebaseinstallations.googleapis.com',
+            'firebaseremoteconfig.googleapis.com', 'media.tenor.com', 'ip-api.com',
+            'assoc-amazon.com', 'ebayrtm.com', 'conversionsapigateway.com',
             's3.amazonaws.com', 'd123.cloudfront.net', 'www.cloudflare.com',
             'www.google.com', 'mail.google.com', 'www.youtube.com', 'www.apple.com',
             'store.steampowered.com', 'steamcommunity.com', 'cache1.steamcontent.com',
             'api.openai.com', 'claude.ai', 'www.facebook.com', 'muse.ai',
-            'js.stripe.com', 'www.bybit.com', 'www.binance.com', 'www.okx.com',
+            'js.stripe.com', 'www.bybit.com',
         ]
         for host in must_not:
             self.assertEqual(self.match_any_group(host), [], f'Unexpected match for {host}: {self.match_any_group(host)}')
@@ -123,8 +148,6 @@ class GroupRulesSafetyTests(unittest.TestCase):
             ROOT / 'Surge/Ruleset/Stripe/stripe.list',
             ROOT / 'Surge/Ruleset/Custom/Direct.list',
             ROOT / 'Surge/Ruleset/Custom/Reject.list',
-            ROOT / 'Surge/Ruleset/Talkatone/talkatone-direct.list',
-            ROOT / 'Surge/Ruleset/Talkatone/talkatone-proxy.list',
         ]
         for ext_path in external_lists:
             for raw in ext_path.read_text(encoding='utf-8').splitlines():
@@ -144,7 +167,7 @@ class GroupRulesSafetyTests(unittest.TestCase):
 
     def test_non_ip_and_no_resolve_invariants(self):
         for rel, content in self.outputs.items():
-            is_ip = rel.name.endswith(('IP.yaml', 'IP.list', '-ip.list'))
+            is_ip = rel.name.endswith(('IP.yaml', 'IP.list'))
             for raw in content.splitlines():
                 line = raw.strip()
                 if not line or line.startswith('#') or line == 'payload:':
@@ -159,10 +182,11 @@ class GroupRulesSafetyTests(unittest.TestCase):
                     self.assertTrue(line.endswith(',no-resolve'), f'{rel} missing no-resolve: {line}')
 
     def test_validation_rejects_forbidden_shared_roots(self):
-        bad = copy.deepcopy(self.by_name['HKBank'])
-        bad['sections']['hsbc_hk']['rules'].append('DOMAIN-SUFFIX,alipay.com')
-        with self.assertRaises(ValueError):
-            grp_gen.validate_manifest(bad, 'hkbank.json')
+        for bad_domain in ('alipay.com', 'npmjs.org', 'appsflayer.com', 'tenor.com'):
+            bad = copy.deepcopy(self.by_name['HKBank'])
+            bad['sections']['hsbc_hk']['rules'].append(f'DOMAIN-SUFFIX,{bad_domain}')
+            with self.assertRaises(ValueError):
+                grp_gen.validate_manifest(bad, 'hkbank.json')
 
     def test_generation_idempotence_in_temp_dir(self):
         with tempfile.TemporaryDirectory() as tmp:

@@ -1,0 +1,9 @@
+# Generated from Groups/manifests; run python Groups/generate.py.
+# =====================================================================
+# Talkatone 专属公网 IP 段（全部加 no-resolve，置于 IP 规则区）
+# =====================================================================
+IP-CIDR,50.117.27.0/24,no-resolve
+IP-CIDR,63.251.124.0/24,no-resolve
+IP-CIDR,69.46.75.0/24,no-resolve
+IP-CIDR,205.164.56.0/24,no-resolve
+IP-CIDR,216.172.154.0/24,no-resolve

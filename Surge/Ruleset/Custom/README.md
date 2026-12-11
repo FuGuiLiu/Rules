@@ -28,13 +28,16 @@
 | 8 | `Surge/Ruleset/HKBank/HKBank.list` / `HKBankIP.list` | `香港银行` | 香港银行与支付宝HK（默认直连，可按需切代理/香港/`REJECT`） |
 | 9 | `Surge/Ruleset/Broker/Broker.list` | `港美股券商` | 富途 / 长桥 / IBKR / 老虎 / 嘉信等券商分流 |
 | 10 | `Surge/Ruleset/Wallet/Wallet.list` | `跨境钱包` | Wise / Revolut / OCBC / N26 / 虚拟卡分流 |
-| 11 | `Surge/Ruleset/Gemini/Gemini.list` | `Gemini` | Gemini / AI Studio / Antigravity / NotebookLM（置于 Google 前） |
-| 12 | `Surge/Ruleset/AITools/AITools.list` | `AI工具` | Perplexity / Cursor / Windsurf / HuggingFace / OpenRouter / Kiro 等 |
-| 13 | `Surge/Ruleset/X/X.list` | `X` | X (Twitter) + Grok / xAI 双端统一分流 |
-| 14 | `Surge/Ruleset/Ecommerce/Ecommerce.list` | `跨境电商` | Amazon 全球零售 + eBay（严禁劫持 AWS） |
-| 15 | `Surge/Ruleset/GamePlatform/GamePlatform.list` | `游戏平台` | Epic / Blizzard / Nintendo / PSN / Xbox / EA / Riot（排除 Steam） |
-| 16 | `Surge/Ruleset/Talkatone/talkatone-*.list` | `Talkatone` / `REJECT-DROP` | Talkatone 去广告与非 IP / IP 分离规则 |
-| 17 | `Surge/Ruleset/Custom/Proxy.list` | `自定义代理` | 个人强制代理（置于分应用后、国内直连前，专治漏网域名） |
+| 11 | `Surge/Ruleset/Binance/Binance.list` | `Binance` | 币安完整官方域（剔除 `appsflayer.com` 等噪音） |
+| 12 | `Surge/Ruleset/OKX/OKX.list` | `OKX` | OKX 完整官方域（双端同步） |
+| 13 | `Surge/Ruleset/Gemini/Gemini.list` | `Gemini` | Gemini / AI Studio / Antigravity / NotebookLM（置于 Google 前） |
+| 14 | `Surge/Ruleset/AITools/AITools.list` | `AI工具` | Perplexity / Cursor / Windsurf / Copilot / HuggingFace / OpenRouter / Kiro 等 |
+| 15 | `Surge/Ruleset/GitHub/GitHub.list` | `GitHub` | 纯 GitHub 生态（剥离 npmjs 与宽泛 keyword） |
+| 16 | `Surge/Ruleset/X/X.list` | `X` | X (Twitter) + Grok / xAI 双端统一分流 |
+| 17 | `Surge/Ruleset/Ecommerce/Ecommerce.list` | `跨境电商` | Amazon 全球零售 + eBay（严禁劫持 AWS） |
+| 18 | `Surge/Ruleset/GamePlatform/GamePlatform.list` | `游戏平台` | Epic / Blizzard / Nintendo / PSN / Xbox / EA / Riot（排除 Steam） |
+| 19 | `Surge/Ruleset/Talkatone/Talkatone.list` / `TalkatoneIP.list` | `Talkatone` | 纯净 Talkatone 专属域名与 IP（绝不误伤 Firebase / Tenor） |
+| 20 | `Surge/Ruleset/Custom/Proxy.list` | `自定义代理` | 个人强制代理（置于分应用后、国内直连前，专治漏网域名） |
 
 > 注：`Claude`、`OpenAI`、`Bybit`、`Stripe` 保留原有路径以兼容已有设备引用。
 

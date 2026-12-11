@@ -1,5 +1,5 @@
 # Generated from Groups/manifests; run python Groups/generate.py.
-# HKBank 经 APNIC RDAP 核验的自有独占 IP 段（Mihomo behavior: ipcidr）
+# HKBank 专属公网 IP 段（Mihomo behavior: ipcidr，规则区配合 no-resolve 使用）
 payload:
   - '202.127.168.0/21'
   - '203.34.252.0/23'

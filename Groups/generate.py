@@ -12,12 +12,28 @@ MANIFEST_FILES = (
     'hkbank.json',
     'broker.json',
     'wallet.json',
+    'binance.json',
+    'okx.json',
     'gemini.json',
     'aitools.json',
+    'github.json',
     'x.json',
+    'talkatone.json',
     'ecommerce.json',
     'gameplatform.json',
 )
+# Reviewed intentional first-match overlaps where a narrow exact host in a higher-priority
+# group (AITools) precedes a broader suffix in a lower-priority group (GitHub).
+INTENTIONAL_OVERLAPS = {
+    (
+        ('AITools', 'DOMAIN,copilot-proxy.githubusercontent.com'),
+        ('GitHub', 'DOMAIN-SUFFIX,githubusercontent.com'),
+    ),
+    (
+        ('AITools', 'DOMAIN,copilot-workspace.githubnext.com'),
+        ('GitHub', 'DOMAIN-SUFFIX,githubnext.com'),
+    ),
+}
 # Broad shared cloud / CDN / analytics / Mainland-bank / unrelated root domains
 # that must NEVER be captured into any personal service group.
 FORBIDDEN_SHARED_ROOTS = {
@@ -29,18 +45,21 @@ FORBIDDEN_SHARED_ROOTS = {
     'fastly-edge.com', 'google.com', 'googleapis.com', 'gstatic.com',
     'youtube.com', 'ytimg.com', 'apple.com', 'microsoft.com', 'vercel.com',
     'stripe.com', 'stripe.network', 'arkoselabs.com', 'appsflyersdk.com',
-    'crashlytics.com', 'app-measurement.com', 'tealiumiq.com',
+    'appsflayer.com', 'crashlytics.com', 'app-measurement.com', 'tealiumiq.com',
     'online-metrix.net', 'liveperson.net', 'lpsnmedia.net', 'optimizely.com',
     'tiqcdn.com', 'appdynamics.com', 'mixpanel.com', 'sentry.io',
-    'datadoghq.com', 'steampowered.com', 'steamcommunity.com',
-    'steamstatic.com', 'steamcontent.com', 'steamserver.net',
+    'datadoghq.com', 'lytics.io', 'we-stats.com', 'conversionsapigateway.com',
+    'assoc-amazon.com', 'ebayrtm.com', 'npmjs.com', 'npmjs.org',
+    'npm.community', 'tenor.com', 'ip-api.com',
+    'firebaseinstallations.googleapis.com', 'firebaseremoteconfig.googleapis.com',
+    'firebaselogging-pa.googleapis.com', 'steampowered.com',
+    'steamcommunity.com', 'steamstatic.com', 'steamcontent.com', 'steamserver.net',
 }
 DOMAIN = re.compile(
     r'(?:[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?\.)+'
     r'[a-z](?:[a-z0-9-]{0,61}[a-z0-9])?'
 )
 HEADER = '# Generated from Groups/manifests; run python Groups/generate.py.\n'
-TALKATONE_HEADER = '# Generated from common/talkatone/*.yaml; run python Groups/generate.py.\n'
 
 
 def matches(rule, hostname):
@@ -53,6 +72,10 @@ def matches(rule, hostname):
 
 def overlaps(left, right):
     return matches(left, right.split(',')[1]) or matches(right, left.split(',')[1])
+
+
+def is_intentional_overlap(left_pair, right_pair):
+    return (left_pair, right_pair) in INTENTIONAL_OVERLAPS or (right_pair, left_pair) in INTENTIONAL_OVERLAPS
 
 
 def unique_keys(pairs):
@@ -139,31 +162,11 @@ def load_all_manifests(manifest_dir=MANIFEST_DIR):
             for rule in sec_obj['rules']:
                 all_entries.append((data['name'], rule))
 
-    # Cross-manifest zero-overlap invariant
     for idx, (g1, r1) in enumerate(all_entries):
         for g2, r2 in all_entries[idx + 1:]:
-            if g1 != g2 and overlaps(r1, r2):
-                raise ValueError(f'Cross-group overlap: {g1}:{r1} / {g2}:{r2}')
+            if g1 != g2 and overlaps(r1, r2) and not is_intentional_overlap((g1, r1), (g2, r2)):
+                raise ValueError(f'Unreviewed cross-group overlap: {g1}:{r1} / {g2}:{r2}')
     return loaded
-
-
-def parse_talkatone_yaml(path):
-    domains = []
-    ips = []
-    for raw in path.read_text(encoding='utf-8').splitlines():
-        line = raw.strip()
-        if not line.startswith('- '):
-            continue
-        entry = line[2:].strip()
-        if entry.startswith(('IP-CIDR,', 'IP-CIDR6,')):
-            if not entry.endswith(',no-resolve'):
-                entry += ',no-resolve'
-            ips.append(entry)
-        elif entry.startswith(('DOMAIN,', 'DOMAIN-SUFFIX,')):
-            domains.append(entry)
-        else:
-            raise ValueError(f'Unsupported Talkatone rule in {path.name}: {entry}')
-    return domains, ips
 
 
 def render_outputs(manifests, root=ROOT):
@@ -197,13 +200,13 @@ def render_outputs(manifests, root=ROOT):
         if cidrs:
             clash_ip = [
                 HEADER,
-                f'# {name} 经 APNIC RDAP 核验的自有独占 IP 段（Mihomo behavior: ipcidr）\n',
+                f'# {name} 专属公网 IP 段（Mihomo behavior: ipcidr，规则区配合 no-resolve 使用）\n',
                 'payload:\n',
             ] + [f"  - '{cidr}'\n" for cidr in cidrs]
             surge_ip = [
                 HEADER,
                 '# =====================================================================\n',
-                f'# {name} 经 APNIC RDAP 核验的自有独占 IP 段（全部加 no-resolve）\n',
+                f'# {name} 专属公网 IP 段（全部加 no-resolve，置于 IP 规则区）\n',
                 '# =====================================================================\n',
             ]
             for cidr in cidrs:
@@ -211,28 +214,6 @@ def render_outputs(manifests, root=ROOT):
                 surge_ip.append(f'{kind},{cidr},no-resolve\n')
             outputs[Path(f'Clash/RuleSet/{name}/{name}IP.yaml')] = ''.join(clash_ip)
             outputs[Path(f'Surge/Ruleset/{name}/{name}IP.list')] = ''.join(surge_ip)
-
-    # Generate Surge-native Talkatone lists (strictly splitting IP from non-IP!)
-    tk_dir = root / 'common/talkatone'
-    tk_ips = []
-    for part, desc in (
-        ('drop', 'Talkatone 去广告规则（目标策略：REJECT-DROP）'),
-        ('proxy', 'Talkatone 代理规则（目标策略：Talkatone）'),
-        ('direct', 'Talkatone 核心规则（纯域名部分，目标策略：Talkatone）'),
-    ):
-        domains, ips = parse_talkatone_yaml(tk_dir / f'talkatone-{part}.yaml')
-        tk_ips.extend(ips)
-        lines = [
-            TALKATONE_HEADER,
-            f'# {desc}\n',
-        ] + [f'{rule}\n' for rule in domains]
-        outputs[Path(f'Surge/Ruleset/Talkatone/talkatone-{part}.list')] = ''.join(lines)
-
-    ip_lines = [
-        TALKATONE_HEADER,
-        '# Talkatone IP 段规则（全部加 no-resolve，置于 IP 规则区）\n',
-    ] + [f'{rule}\n' for rule in tk_ips]
-    outputs[Path('Surge/Ruleset/Talkatone/talkatone-ip.list')] = ''.join(ip_lines)
 
     return outputs
 
