@@ -1,0 +1,120 @@
+{
+  "version": 1,
+  "name": "HKBank",
+  "title": "香港银行 / 支付宝HK 专属分流规则（默认直连，可按需切香港/代理/REJECT）",
+  "sections": {
+    "bochk": {
+      "label": "中银香港 BOCHK（含中银信用卡 / 中银国际）",
+      "rules": [
+        "DOMAIN-SUFFIX,bochk.com",
+        "DOMAIN-SUFFIX,bochk.com.hk",
+        "DOMAIN-SUFFIX,bocgroup.com",
+        "DOMAIN-SUFFIX,boccc.com.hk",
+        "DOMAIN-SUFFIX,boci.com.hk",
+        "DOMAIN-SUFFIX,posangonline.com"
+      ]
+    },
+    "icbcasia": {
+      "label": "工银亚洲 ICBC Asia（精准子域隔离内地 icbc.com.cn）",
+      "rules": [
+        "DOMAIN-SUFFIX,icbcasia.com",
+        "DOMAIN-SUFFIX,myebankasia.icbc.com.cn",
+        "DOMAIN-SUFFIX,corpebankasia.icbc.com.cn"
+      ]
+    },
+    "zabank": {
+      "label": "众安银行 ZA Bank（含专属 CDN 与监控域）",
+      "rules": [
+        "DOMAIN-SUFFIX,za.group",
+        "DOMAIN-SUFFIX,zabank.com.hk",
+        "DOMAIN-SUFFIX,zainvest.group",
+        "DOMAIN-SUFFIX,zaticdn.com",
+        "DOMAIN-SUFFIX,zajourney.com",
+        "DOMAIN-SUFFIX,zaintl.com",
+        "DOMAIN-SUFFIX,zafinsvc.com",
+        "DOMAIN-SUFFIX,zatech.com"
+      ]
+    },
+    "hangseng": {
+      "label": "恒生银行 Hang Seng Bank HK",
+      "rules": [
+        "DOMAIN-SUFFIX,hangseng.com",
+        "DOMAIN-SUFFIX,hangseng.com.hk"
+      ]
+    },
+    "hsbc_hk": {
+      "label": "汇丰香港 HSBC HK（含集团云域 vv1865 / AWS WAF 专域）",
+      "rules": [
+        "DOMAIN-SUFFIX,hsbc.com.hk",
+        "DOMAIN-SUFFIX,hsbc.hk",
+        "DOMAIN-SUFFIX,hk.hsbc.com",
+        "DOMAIN-SUFFIX,hsbcnet.com",
+        "DOMAIN-SUFFIX,cloud.hsbc",
+        "DOMAIN-SUFFIX,vv1865.com",
+        "DOMAIN,hsbc.edge.sdk.awswaf.com",
+        "DOMAIN,c-hsbc.lytics.io",
+        "DOMAIN,log-58144bf0.we-stats.com"
+      ]
+    },
+    "elebank": {
+      "label": "大象银行 EleBank（原天星银行 Airstar Bank）",
+      "rules": [
+        "DOMAIN-SUFFIX,elebank.com",
+        "DOMAIN-SUFFIX,airstarbank.com"
+      ]
+    },
+    "paobank": {
+      "label": "平安壹账通银行 PAObank / Ping An Digital Bank",
+      "rules": [
+        "DOMAIN-SUFFIX,paob.com.hk",
+        "DOMAIN-SUFFIX,pingandb.com"
+      ]
+    },
+    "antbank_alipayhk": {
+      "label": "蚂蚁银行 Ant Bank HK & 支付宝HK AlipayHK（精准隔离内地 alipay.com）",
+      "rules": [
+        "DOMAIN-SUFFIX,antbank.hk",
+        "DOMAIN-SUFFIX,antbank.com.hk",
+        "DOMAIN,antbank-cdn.marmot-cloud.com",
+        "DOMAIN,ant-hkbank-linkd.cn-hongkong.log.aliyuncs.com",
+        "DOMAIN-SUFFIX,alipayhk.com",
+        "DOMAIN-SUFFIX,alipay.hk",
+        "DOMAIN-SUFFIX,alipayhk.co",
+        "DOMAIN,basement-hk.alipay.com"
+      ]
+    },
+    "other_hk_banks": {
+      "label": "其他香港主流实体与数字银行",
+      "rules": [
+        "DOMAIN-SUFFIX,mox.com",
+        "DOMAIN-SUFFIX,welab.bank",
+        "DOMAIN-SUFFIX,fusionbank.com",
+        "DOMAIN-SUFFIX,livibank.com",
+        "DOMAIN-SUFFIX,livi.bank",
+        "DOMAIN-SUFFIX,hkbea.com",
+        "DOMAIN-SUFFIX,sc.com.hk",
+        "DOMAIN-SUFFIX,standardchartered.com.hk",
+        "DOMAIN-SUFFIX,citibank.com.hk",
+        "DOMAIN-SUFFIX,dbs.com.hk",
+        "DOMAIN-SUFFIX,cmbwinglungbank.com",
+        "DOMAIN-SUFFIX,cncbinternational.com",
+        "DOMAIN-SUFFIX,ncb.com.hk",
+        "DOMAIN-SUFFIX,chiyubank.com",
+        "DOMAIN-SUFFIX,dahsing.com",
+        "DOMAIN-SUFFIX,bankcomm.com.hk",
+        "DOMAIN-SUFFIX,chbank.com",
+        "DOMAIN-SUFFIX,fubonbank.com.hk",
+        "DOMAIN-SUFFIX,publicbank.com.hk",
+        "DOMAIN-SUFFIX,shacombank.com.hk",
+        "DOMAIN-SUFFIX,ocbc.com.hk",
+        "DOMAIN-SUFFIX,ocbcwhhk.com"
+      ]
+    }
+  },
+  "ipcidr": [
+    "202.127.168.0/21",
+    "203.34.252.0/23",
+    "203.112.80.0/20",
+    "210.176.87.0/25"
+  ]
+}

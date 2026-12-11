@@ -1,0 +1,55 @@
+# Generated from Groups/manifests; run python Groups/generate.py.
+# =====================================================================
+# 跨境电商专属分流规则（Amazon 全球零售 + eBay，严禁劫持 AWS 云域名）
+# 纯非 IP 域名规则，策略在主配置 RULE-SET 后指定
+# =====================================================================
+
+# --- Amazon 全球零售与媒体 CDN（不含 amazonaws.com / cloudfront.net） ---
+DOMAIN-SUFFIX,amazon.com
+DOMAIN-SUFFIX,amazon.co.jp
+DOMAIN-SUFFIX,amazon.co.uk
+DOMAIN-SUFFIX,amazon.de
+DOMAIN-SUFFIX,amazon.fr
+DOMAIN-SUFFIX,amazon.ca
+DOMAIN-SUFFIX,amazon.com.au
+DOMAIN-SUFFIX,amazon.sg
+DOMAIN-SUFFIX,amazon.it
+DOMAIN-SUFFIX,amazon.es
+DOMAIN-SUFFIX,amazon.nl
+DOMAIN-SUFFIX,amazon.se
+DOMAIN-SUFFIX,amazon.pl
+DOMAIN-SUFFIX,amazon.in
+DOMAIN-SUFFIX,amazon.com.mx
+DOMAIN-SUFFIX,amazon.com.br
+DOMAIN-SUFFIX,amazon.ae
+DOMAIN-SUFFIX,amazon.sa
+DOMAIN-SUFFIX,amzn.to
+DOMAIN-SUFFIX,amzn.eu
+DOMAIN-SUFFIX,amzn.asia
+DOMAIN-SUFFIX,amzn.com
+DOMAIN-SUFFIX,media-amazon.com
+DOMAIN-SUFFIX,images-amazon.com
+DOMAIN-SUFFIX,ssl-images-amazon.com
+DOMAIN-SUFFIX,assoc-amazon.com
+DOMAIN-SUFFIX,amazonpay.com
+DOMAIN-SUFFIX,amazonpay.jp
+
+# --- eBay 全球零售与图片 CDN ---
+DOMAIN-SUFFIX,ebay.com
+DOMAIN-SUFFIX,ebay.co.uk
+DOMAIN-SUFFIX,ebay.de
+DOMAIN-SUFFIX,ebay.fr
+DOMAIN-SUFFIX,ebay.ca
+DOMAIN-SUFFIX,ebay.com.au
+DOMAIN-SUFFIX,ebay.com.hk
+DOMAIN-SUFFIX,ebay.com.sg
+DOMAIN-SUFFIX,ebay.co.jp
+DOMAIN-SUFFIX,ebay.it
+DOMAIN-SUFFIX,ebay.es
+DOMAIN-SUFFIX,ebay.nl
+DOMAIN-SUFFIX,ebaystatic.com
+DOMAIN-SUFFIX,ebayimg.com
+DOMAIN-SUFFIX,ebaycdn.net
+DOMAIN-SUFFIX,ebayinc.com
+DOMAIN-SUFFIX,ebaydesc.com
+DOMAIN-SUFFIX,ebayrtm.com

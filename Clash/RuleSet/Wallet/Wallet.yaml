@@ -1,0 +1,44 @@
+# Generated from Groups/manifests; run python Groups/generate.py.
+# 跨境钱包 / 海外数字银行专属分流规则（Wise / Revolut / OCBC / N26 / 虚拟卡等）
+# 纯非 IP 域名规则（零 IP / 零 ASN，避免触发本地 DNS 解析）
+payload:
+  # Wise (TransferWise)
+  - DOMAIN-SUFFIX,wise.com
+  - DOMAIN-SUFFIX,transferwise.com
+  - DOMAIN-SUFFIX,wi.se
+  - DOMAIN-SUFFIX,wiseconnect.io
+  # Revolut
+  - DOMAIN-SUFFIX,revolut.com
+  - DOMAIN-SUFFIX,revolut.me
+  - DOMAIN-SUFFIX,revolut.codes
+  # 新加坡华侨银行 OCBC（精准隔离香港 ocbc.com.hk）
+  - DOMAIN-SUFFIX,ocbc.com
+  - DOMAIN-SUFFIX,iocbc.com
+  - DOMAIN-SUFFIX,bankofsingapore.com
+  - DOMAIN-SUFFIX,ocbc.com.my
+  # 欧美数字银行与跨境收款（N26 / Monzo / iFAST / Payoneer / Airwallex / Mercury）
+  - DOMAIN-SUFFIX,n26.com
+  - DOMAIN-SUFFIX,tech26.de
+  - DOMAIN-SUFFIX,number26.de
+  - DOMAIN-SUFFIX,monzo.com
+  - DOMAIN-SUFFIX,starlingbank.com
+  - DOMAIN-SUFFIX,ifastgb.com
+  - DOMAIN-SUFFIX,ifastcorp.com
+  - DOMAIN-SUFFIX,payoneer.com
+  - DOMAIN-SUFFIX,airwallex.com
+  - DOMAIN-SUFFIX,mercury.com
+  - DOMAIN-SUFFIX,relayfi.com
+  - DOMAIN-SUFFIX,chime.com
+  - DOMAIN-SUFFIX,sofi.com
+  # 常用虚拟卡 / U卡（RedotPay / Infini / PokePay / OneKey / WildCard 等）
+  - DOMAIN-SUFFIX,redotpay.com
+  - DOMAIN-SUFFIX,infini.money
+  - DOMAIN-SUFFIX,pokepay.cc
+  - DOMAIN-SUFFIX,pokepay.io
+  - DOMAIN-SUFFIX,onekey.so
+  - DOMAIN-SUFFIX,onekey.card
+  - DOMAIN-SUFFIX,depay.one
+  - DOMAIN-SUFFIX,dupay.one
+  - DOMAIN-SUFFIX,bewildcard.com
+  - DOMAIN-SUFFIX,fomepay.com
+  - DOMAIN-SUFFIX,nobepay.com

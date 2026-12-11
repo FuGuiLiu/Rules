@@ -1,0 +1,56 @@
+# Generated from Groups/manifests; run python Groups/generate.py.
+# 海外游戏平台专属分流规则（Epic / Blizzard / Nintendo / PlayStation / Xbox / EA / Riot，严禁与 Steam 冲突）
+# 纯非 IP 域名规则（零 IP / 零 ASN，避免触发本地 DNS 解析）
+payload:
+  # Epic Games
+  - DOMAIN-SUFFIX,epicgames.com
+  - DOMAIN-SUFFIX,epicgames.dev
+  - DOMAIN-SUFFIX,unrealengine.com
+  - DOMAIN-SUFFIX,eac-cdn.com
+  - DOMAIN-SUFFIX,easyanticheat.net
+  - DOMAIN-SUFFIX,fortnite.com
+  # Blizzard / Battle.net
+  - DOMAIN-SUFFIX,blizzard.com
+  - DOMAIN-SUFFIX,battle.net
+  - DOMAIN-SUFFIX,blizzardgearstore.com
+  - DOMAIN-SUFFIX,blz-contentstack.com
+  - DOMAIN,blzddist1-a.akamaihd.net
+  # Nintendo
+  - DOMAIN-SUFFIX,nintendo.com
+  - DOMAIN-SUFFIX,nintendo.net
+  - DOMAIN-SUFFIX,nintendo.co.jp
+  - DOMAIN-SUFFIX,nintendo.co.uk
+  - DOMAIN-SUFFIX,nintendo.eu
+  - DOMAIN-SUFFIX,nintendo.com.hk
+  - DOMAIN-SUFFIX,nintendo.com.au
+  - DOMAIN-SUFFIX,nintendoswitch.com
+  - DOMAIN-SUFFIX,nintendowifi.net
+  - DOMAIN-SUFFIX,amiibo.com
+  # PlayStation / PSN
+  - DOMAIN-SUFFIX,playstation.com
+  - DOMAIN-SUFFIX,playstation.net
+  - DOMAIN-SUFFIX,playstationnetwork.com
+  - DOMAIN-SUFFIX,sonyentertainmentnetwork.com
+  # Xbox / Mojang / Bethesda
+  - DOMAIN-SUFFIX,xbox.com
+  - DOMAIN-SUFFIX,xboxlive.com
+  - DOMAIN-SUFFIX,xboxab.com
+  - DOMAIN-SUFFIX,xboxservices.com
+  - DOMAIN-SUFFIX,gamepass.com
+  - DOMAIN-SUFFIX,minecraft.net
+  - DOMAIN-SUFFIX,mojang.com
+  - DOMAIN-SUFFIX,bethesda.net
+  # EA / Origin
+  - DOMAIN-SUFFIX,ea.com
+  - DOMAIN-SUFFIX,origin.com
+  - DOMAIN-SUFFIX,eaplay.com
+  - DOMAIN,eaassets-a.akamaihd.net
+  - DOMAIN-SUFFIX,tnt-ea.com
+  # Riot Games
+  - DOMAIN-SUFFIX,riotgames.com
+  - DOMAIN-SUFFIX,riotcdn.net
+  - DOMAIN-SUFFIX,rgpub.io
+  - DOMAIN-SUFFIX,leagueoflegends.com
+  - DOMAIN-SUFFIX,playvalorant.com
+  - DOMAIN-SUFFIX,valorant.com
+  - DOMAIN-SUFFIX,pvp.net

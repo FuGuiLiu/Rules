@@ -1,0 +1,113 @@
+# Generated from Groups/manifests; run python Groups/generate.py.
+# 港美股券商专属分流规则（富途 / 长桥 / IBKR / 老虎 / 嘉信 / 华盛 / 微牛等）
+# 纯非 IP 域名规则（零 IP / 零 ASN，避免触发本地 DNS 解析）
+payload:
+  # 富途 Futu / moomoo
+  - DOMAIN-SUFFIX,futunn.com
+  - DOMAIN-SUFFIX,futuhk.com
+  - DOMAIN-SUFFIX,futuhk1.com
+  - DOMAIN-SUFFIX,futuhk2.com
+  - DOMAIN-SUFFIX,futuhongkong.com
+  - DOMAIN-SUFFIX,futuhkapp.com
+  - DOMAIN-SUFFIX,futufin.com
+  - DOMAIN-SUFFIX,futustatic.com
+  - DOMAIN-SUFFIX,futu.com
+  - DOMAIN-SUFFIX,futu.cn
+  - DOMAIN-SUFFIX,futu.hk
+  - DOMAIN-SUFFIX,futu.link
+  - DOMAIN-SUFFIX,futu5.com
+  - DOMAIN-SUFFIX,futuau.com
+  - DOMAIN-SUFFIX,futusg.com
+  - DOMAIN-SUFFIX,futuie.com
+  - DOMAIN-SUFFIX,futuinc.com
+  - DOMAIN-SUFFIX,futuniuniu.com
+  - DOMAIN-SUFFIX,futuholdings.com
+  - DOMAIN-SUFFIX,futuesop.com
+  - DOMAIN-SUFFIX,ftesop.com
+  - DOMAIN-SUFFIX,futubull.cn
+  - DOMAIN-SUFFIX,futuchain.com
+  - DOMAIN-SUFFIX,fututrade.com
+  - DOMAIN-SUFFIX,fututrustee.com
+  - DOMAIN-SUFFIX,futuoa.com
+  - DOMAIN-SUFFIX,futubos.com
+  - DOMAIN-SUFFIX,futuhn.com
+  - DOMAIN-SUFFIX,moomoo.com
+  - DOMAIN-SUFFIX,moomooapp.com
+  - DOMAIN-SUFFIX,moomoocn.com
+  - DOMAIN-SUFFIX,moomoobull.com
+  - DOMAIN-SUFFIX,moomooequity.com
+  - DOMAIN-SUFFIX,moomootrustee.com
+  - DOMAIN-SUFFIX,moomoocrypto.com
+  # 长桥 Longbridge / LongPort
+  - DOMAIN-SUFFIX,longbridge.com
+  - DOMAIN-SUFFIX,longbridge.hk
+  - DOMAIN-SUFFIX,longbridge.sg
+  - DOMAIN-SUFFIX,longbridge.global
+  - DOMAIN-SUFFIX,longbridge.cloud
+  - DOMAIN-SUFFIX,longbridge.cn
+  - DOMAIN-SUFFIX,longbridgeapp.com
+  - DOMAIN-SUFFIX,longbridgehk.com
+  - DOMAIN-SUFFIX,longportapp.com
+  - DOMAIN-SUFFIX,longportapp.cn
+  - DOMAIN-SUFFIX,lbkrs.com
+  - DOMAIN-SUFFIX,lbctrl.com
+  - DOMAIN-SUFFIX,wbrks.com
+  # 盈透证券 Interactive Brokers (IBKR)
+  - DOMAIN-SUFFIX,interactivebrokers.com
+  - DOMAIN-SUFFIX,interactivebrokers.com.hk
+  - DOMAIN-SUFFIX,interactivebrokers.com.sg
+  - DOMAIN-SUFFIX,interactivebrokers.co.uk
+  - DOMAIN-SUFFIX,interactivebrokers.eu
+  - DOMAIN-SUFFIX,interactivebrokers.ca
+  - DOMAIN-SUFFIX,interactivebrokers.com.au
+  - DOMAIN-SUFFIX,interactivebrokers.co.jp
+  - DOMAIN-SUFFIX,ibkr.com
+  - DOMAIN-SUFFIX,ibkr.com.cn
+  - DOMAIN-SUFFIX,ibkr.com.sg
+  - DOMAIN-SUFFIX,ibkram.com
+  - DOMAIN-SUFFIX,clientam.com
+  - DOMAIN-SUFFIX,clientam.com.hk
+  - DOMAIN-SUFFIX,clientam.ch
+  - DOMAIN-SUFFIX,greenwichcompliance.com
+  # 老虎证券 Tiger Brokers
+  - DOMAIN-SUFFIX,itiger.com
+  - DOMAIN-SUFFIX,itigerup.com
+  - DOMAIN-SUFFIX,itigergrowtha.com
+  - DOMAIN-SUFFIX,laohu8.com
+  - DOMAIN-SUFFIX,tigerfintech.com
+  - DOMAIN-SUFFIX,tigerbrokers.com
+  - DOMAIN-SUFFIX,tigerbrokers.com.sg
+  - DOMAIN-SUFFIX,tigerbrokers.com.hk
+  - DOMAIN-SUFFIX,tigerbrokers.net
+  - DOMAIN-SUFFIX,tigerbrokers.nz
+  - DOMAIN-SUFFIX,tigertrade.app
+  - DOMAIN-SUFFIX,tradeup.com
+  - DOMAIN-SUFFIX,tigerbbs.com
+  - DOMAIN-SUFFIX,tigerbbs.cn
+  - DOMAIN-SUFFIX,xiaohu8.com
+  - DOMAIN-SUFFIX,zhijianfengyi.com
+  - DOMAIN-SUFFIX,zhijianfengyi.cn
+  - DOMAIN-SUFFIX,skytigris.cn
+  # 嘉信理财 Charles Schwab
+  - DOMAIN-SUFFIX,schwab.com
+  - DOMAIN-SUFFIX,schwab.com.hk
+  - DOMAIN-SUFFIX,schwab.com.sg
+  - DOMAIN-SUFFIX,schwab.com.au
+  - DOMAIN-SUFFIX,schwab.co.uk
+  - DOMAIN-SUFFIX,schwab.com.cn
+  - DOMAIN-SUFFIX,schwabcharitable.org
+  - DOMAIN-SUFFIX,schwabinstitutional.com
+  - DOMAIN-SUFFIX,schwab.acsitefactory.com
+  # 华盛 / 微牛 / 第一证券 / 盈立 / 复星 / TradingView
+  - DOMAIN-SUFFIX,hstong.com
+  - DOMAIN-SUFFIX,vbkr.com
+  - DOMAIN-SUFFIX,webull.com
+  - DOMAIN-SUFFIX,webull.hk
+  - DOMAIN-SUFFIX,webullfintech.com
+  - DOMAIN-SUFFIX,webullfinance.com
+  - DOMAIN-SUFFIX,firstrade.com
+  - DOMAIN-SUFFIX,usmart.hk
+  - DOMAIN-SUFFIX,usmart66.com
+  - DOMAIN-SUFFIX,usmartglobal.com
+  - DOMAIN-SUFFIX,fosunwealth.com
+  - DOMAIN-SUFFIX,tradingview.com

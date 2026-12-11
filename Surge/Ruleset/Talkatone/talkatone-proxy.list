@@ -1,0 +1,6 @@
+# Generated from common/talkatone/*.yaml; run python Groups/generate.py.
+# Talkatone 代理规则（目标策略：Talkatone）
+DOMAIN-SUFFIX,tktn.at
+DOMAIN-SUFFIX,tktn.be
+DOMAIN-SUFFIX,vm.talkatone.com
+DOMAIN-SUFFIX,tenor.com
