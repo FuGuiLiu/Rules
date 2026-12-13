@@ -1,0 +1,19 @@
+# Generated from canonical manifests; run python QuantumultX/generate.py.
+# =====================================================================
+# 欧美合规交易所专属分流规则（Coinbase / Kraken，与禁美交易所彻底隔离）
+# Quantumult X 原生纯域名分流规则（opt-parser=false，零 IP / 零 ASN）
+# =====================================================================
+
+# --- Coinbase ---
+host-suffix, coinbase.com, 欧美交易所
+host-suffix, coinbase.pro, 欧美交易所
+host-suffix, cbhq.net, 欧美交易所
+host-suffix, cb-static.com, 欧美交易所
+host-suffix, coinbase-corp.com, 欧美交易所
+host-suffix, coinbase.dev, 欧美交易所
+
+# --- Kraken（含 Krak 支付与母公司 Payward） ---
+host-suffix, kraken.com, 欧美交易所
+host-suffix, kraken.onl, 欧美交易所
+host-suffix, krak.app, 欧美交易所
+host-suffix, payward.com, 欧美交易所

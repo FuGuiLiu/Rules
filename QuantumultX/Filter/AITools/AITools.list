@@ -1,0 +1,58 @@
+# Generated from canonical manifests; run python QuantumultX/generate.py.
+# =====================================================================
+# AI 工具与编程生态专属分流规则（Perplexity / Cursor / Windsurf / HuggingFace / OpenRouter / Kiro 等）
+# Quantumult X 原生纯域名分流规则（opt-parser=false，零 IP / 零 ASN）
+# =====================================================================
+
+# --- Perplexity ---
+host-suffix, perplexity.ai, 其它AI工具
+host-suffix, perplexity.com, 其它AI工具
+host-suffix, pplx.ai, 其它AI工具
+host, ppl-ai-file-upload.s3.amazonaws.com, 其它AI工具
+host, pplx-res.cloudinary.com, 其它AI工具
+
+# --- AI 编程 IDE（Cursor / Windsurf / Codeium / Kiro / GitHub Copilot / v0 / Lovable / Bolt） ---
+host-suffix, cursor.com, 其它AI工具
+host-suffix, cursor.sh, 其它AI工具
+host-suffix, cursorapi.com, 其它AI工具
+host-suffix, cursor-cdn.com, 其它AI工具
+host-suffix, cursorvm.com, 其它AI工具
+host-suffix, windsurf.com, 其它AI工具
+host-suffix, windsurf.build, 其它AI工具
+host-suffix, codeium.com, 其它AI工具
+host-suffix, codeiumdata.com, 其它AI工具
+host-suffix, kiro.dev, 其它AI工具
+host-suffix, githubcopilot.com, 其它AI工具
+host, copilot-proxy.githubusercontent.com, 其它AI工具
+host, copilot-workspace.githubnext.com, 其它AI工具
+host, production-copilot-host-westus.webpubsub.azure.com, 其它AI工具
+host, copilotprodattachments.blob.core.windows.net, 其它AI工具
+host-suffix, v0.dev, 其它AI工具
+host-suffix, v0.app, 其它AI工具
+host-suffix, lovable.dev, 其它AI工具
+host-suffix, bolt.new, 其它AI工具
+
+# --- 模型平台与聚合 API（HuggingFace / OpenRouter / Poe / Groq / Together / Mistral / Fireworks / Manus 等） ---
+host-suffix, huggingface.co, 其它AI工具
+host-suffix, hf.co, 其它AI工具
+host-suffix, hf.space, 其它AI工具
+host-suffix, openrouter.ai, 其它AI工具
+host-suffix, poe.com, 其它AI工具
+host-suffix, poecdn.net, 其它AI工具
+host-suffix, groq.com, 其它AI工具
+host-suffix, together.ai, 其它AI工具
+host-suffix, together.xyz, 其它AI工具
+host-suffix, fireworks.ai, 其它AI工具
+host-suffix, mistral.ai, 其它AI工具
+host-suffix, cohere.ai, 其它AI工具
+host-suffix, cerebras.ai, 其它AI工具
+host-suffix, replicate.com, 其它AI工具
+host-suffix, replicate.delivery, 其它AI工具
+host-suffix, elevenlabs.io, 其它AI工具
+host-suffix, midjourney.com, 其它AI工具
+host-suffix, suno.com, 其它AI工具
+host-suffix, suno.ai, 其它AI工具
+host-suffix, runwayml.com, 其它AI工具
+host-suffix, manus.im, 其它AI工具
+host-suffix, manus.space, 其它AI工具
+host-suffix, civitai.com, 其它AI工具

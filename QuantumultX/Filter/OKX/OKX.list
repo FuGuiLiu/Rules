@@ -1,0 +1,17 @@
+# Generated from canonical manifests; run python QuantumultX/generate.py.
+# =====================================================================
+# OKX 欧易专属分流规则（同步 v2fly/okx 官方完整域，双端一致防风控）
+# Quantumult X 原生纯域名分流规则（opt-parser=false，零 IP / 零 ASN）
+# =====================================================================
+
+# --- OKX 主站 / 镜像 / X Layer / OKLink ---
+host-suffix, okx.com, OKX
+host-suffix, okex.com, OKX
+host-suffix, okx.ac, OKX
+host-suffix, okx.cab, OKX
+host-suffix, okx-dns.com, OKX
+host-suffix, okx-dns1.com, OKX
+host-suffix, okx-dns2.com, OKX
+host-suffix, okx.com.cdn.cloudflare.net, OKX
+host-suffix, xlayer.tech, OKX
+host-suffix, oklink.com, OKX

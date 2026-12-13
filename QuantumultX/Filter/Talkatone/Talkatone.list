@@ -1,0 +1,10 @@
+# Generated from canonical manifests; run python QuantumultX/generate.py.
+# =====================================================================
+# Talkatone 纯净专属分流规则（仅含 Talkatone 自有域名与语音/信令 IP，绝不拦截 Firebase 或劫持 Tenor / ip-api）
+# Quantumult X 原生纯域名分流规则（opt-parser=false，零 IP / 零 ASN）
+# =====================================================================
+
+# --- Talkatone 核心与短链域名 ---
+host-suffix, talkatone.com, Talkatone
+host-suffix, tktn.at, Talkatone
+host-suffix, tktn.be, Talkatone

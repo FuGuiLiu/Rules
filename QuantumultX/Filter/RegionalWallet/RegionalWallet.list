@@ -1,0 +1,21 @@
+# Generated from canonical manifests; run python QuantumultX/generate.py.
+# =====================================================================
+# 区域电子钱包专属分流规则（马来西亚 TnG eWallet / 印尼 GoPay / 尼日利亚 Chipper Cash & Paga）
+# Quantumult X 原生纯域名分流规则（opt-parser=false，零 IP / 零 ASN）
+# =====================================================================
+
+# --- 马来西亚 Touch 'n Go eWallet ---
+host-suffix, touchngo.com.my, 区域钱包
+host-suffix, tngdigital.com.my, 区域钱包
+
+# --- 印尼 GoPay / GoTo Financial（区分捷克 gopay.com） ---
+host-suffix, gopay.co.id, 区域钱包
+host-suffix, gtflabs.io, 区域钱包
+host-suffix, gojek.com, 区域钱包
+
+# --- 尼日利亚 / 非洲钱包（Chipper Cash / Paga） ---
+host-suffix, chippercash.com, 区域钱包
+host-suffix, chipper.ai, 区域钱包
+host, chippercash.app.link, 区域钱包
+host-suffix, mypaga.com, 区域钱包
+host-suffix, paga.com, 区域钱包

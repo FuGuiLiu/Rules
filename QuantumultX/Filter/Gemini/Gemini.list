@@ -1,0 +1,59 @@
+# Generated from canonical manifests; run python QuantumultX/generate.py.
+# =====================================================================
+# Google Gemini / AI Studio / Antigravity / NotebookLM 专属分流规则（须置于 Google 之前）
+# Quantumult X 原生纯域名分流规则（opt-parser=false，零 IP / 零 ASN）
+# =====================================================================
+
+# --- Gemini / DeepMind / AI Studio / Gemma ---
+host-suffix, deepmind.com, Gemini
+host-suffix, deepmind.google, Gemini
+host-suffix, generativeai.google, Gemini
+host-suffix, gemini.google, Gemini
+host-suffix, gemini.google.com, Gemini
+host-suffix, gemini.gstatic.com, Gemini
+host-suffix, bard.google.com, Gemini
+host-suffix, ai.studio, Gemini
+host-suffix, aistudio.google.com, Gemini
+host-suffix, makersuite.google.com, Gemini
+host-suffix, gemma.ai, Gemini
+host, ai.google.dev, Gemini
+host, alkalicore-pa.clients6.google.com, Gemini
+host, alkalimakersuite-pa.clients6.google.com, Gemini
+host, webchannel-alkalimakersuite-pa.clients6.google.com, Gemini
+host, geminiweb-pa.clients.google.com, Gemini
+host, geminiweb-pa.clients6.google.com, Gemini
+host, appsgenaiserver-pa.clients.google.com, Gemini
+host, appsgenaiserver-pa.clients6.google.com, Gemini
+host, appsgenaiserver-pa.googleapis.com, Gemini
+
+# --- Gemini API / Code Assist / Antigravity / NotebookLM / Labs ---
+host-suffix, generativelanguage.googleapis.com, Gemini
+host-suffix, geller-pa.googleapis.com, Gemini
+host-suffix, proactivebackend-pa.googleapis.com, Gemini
+host-suffix, robinfrontend-pa.googleapis.com, Gemini
+host-suffix, aisandbox-pa.googleapis.com, Gemini
+host-suffix, aicode.googleapis.com, Gemini
+host-suffix, aida.googleapis.com, Gemini
+host, cloudaicompanion.googleapis.com, Gemini
+host, cloudcode-pa.googleapis.com, Gemini
+host, daily-cloudcode-pa.googleapis.com, Gemini
+host, antigravity-pa.googleapis.com, Gemini
+host, antigravity.googleapis.com, Gemini
+host-suffix, antigravity.google, Gemini
+host-suffix, antigravity-unleash.goog, Gemini
+host, notebooklm-pa.googleapis.com, Gemini
+host, notebooklm.googleapis.com, Gemini
+host-suffix, labstailwind.pa.googleapis.com, Gemini
+host-suffix, notebook.google, Gemini
+host-suffix, notebook.google.com, Gemini
+host-suffix, notebooklm.google, Gemini
+host-suffix, notebooklm.google.com, Gemini
+host-suffix, jules.google, Gemini
+host-suffix, jules.google.com, Gemini
+host-suffix, labs.google, Gemini
+host-suffix, labs.google.com, Gemini
+host-suffix, flow.google, Gemini
+host-suffix, flow.google.com, Gemini
+host-suffix, opal.google, Gemini
+host-suffix, opal.google.com, Gemini
+host-suffix, stitch.withgoogle.com, Gemini

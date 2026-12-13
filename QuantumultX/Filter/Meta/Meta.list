@@ -1,0 +1,152 @@
+# Generated from canonical manifests; run python QuantumultX/generate.py.
+# =====================================================================
+# Meta 全家桶 Quantumult X 原生纯域名分流规则（零 IP / 零 ASN）
+# 涵盖 Meta AI / Muse、Facebook、Instagram、Threads、WhatsApp、Messenger、Oculus
+# =====================================================================
+
+# --- Meta 核心 / 企业 / 账号中心 ---
+host-suffix, meta.com, Meta
+host-suffix, meta.me, Meta
+host-suffix, atmeta.com, Meta
+host-suffix, metamail.com, Meta
+
+# --- Meta AI / Muse / Muse Spark / Vibes / Llama ---
+host-suffix, muse.ai, Meta
+host-suffix, museai.com, Meta
+host-suffix, meta.ai, Meta
+host-suffix, metaaiusercontent.com, Meta
+host-suffix, metaaivm.com, Meta
+host-suffix, ecto1usercontent.com, Meta
+host-suffix, meta-agents-apps.workers.dev, Meta
+host, d2wd4rtwmj1kpu.cloudfront.net, Meta
+host-suffix, vibes.ai, Meta
+host-suffix, llama.com, Meta
+
+# --- Facebook / CDN / 像素 / Workplace / Business ---
+host-suffix, facebook.com, Meta
+host-suffix, facebook.net, Meta
+host-suffix, fb.com, Meta
+host-suffix, fb.me, Meta
+host-suffix, fb.gg, Meta
+host-suffix, fb.watch, Meta
+host-suffix, fbwat.ch, Meta
+host-suffix, fburl.com, Meta
+host-suffix, fbcdn.net, Meta
+host-suffix, fbcdn.com, Meta
+host, fbcdn-a.akamaihd.net, Meta
+host-suffix, fbsbx.com, Meta
+host-suffix, fbsbx.net, Meta
+host-suffix, tfbnw.net, Meta
+host-suffix, fbthirdpartypixel.com, Meta
+host-suffix, fbthirdpartypixel.net, Meta
+host-suffix, fbthirdpartypixel.org, Meta
+host-suffix, facebookmail.com, Meta
+host-suffix, facebookpay.com, Meta
+host-suffix, facebookbrand.com, Meta
+host-suffix, facebookbrand.net, Meta
+host-suffix, facebookconnect.com, Meta
+host-suffix, facebookgames.com, Meta
+host-suffix, facebooklive.com, Meta
+host-suffix, facebooknews.com, Meta
+host-suffix, facebookportal.com, Meta
+host-suffix, facebooksafety.com, Meta
+host-suffix, facebooksecurity.net, Meta
+host-suffix, facebookshop.com, Meta
+host-suffix, facebookstories.com, Meta
+host-suffix, facebookthreads.net, Meta
+host-suffix, facebookinc.com, Meta
+host-suffix, facebook.design, Meta
+host-suffix, facebook.shop, Meta
+host-suffix, facebook.tv, Meta
+host-suffix, facebook.org, Meta
+host-suffix, facebook.br, Meta
+host-suffix, facebook.ca, Meta
+host-suffix, facebook.cc, Meta
+host-suffix, facebook.co.uk, Meta
+host-suffix, facebook.de, Meta
+host-suffix, facebook.fr, Meta
+host-suffix, facebook.hk, Meta
+host-suffix, facebook.hu, Meta
+host-suffix, facebook.in, Meta
+host-suffix, facebook.jp, Meta
+host-suffix, facebook.nl, Meta
+host-suffix, facebook.se, Meta
+host-suffix, facebook.tw, Meta
+host-suffix, facebook.us, Meta
+host-suffix, aboutfacebook.com, Meta
+host-suffix, thefacebook.com, Meta
+host-suffix, thefacebook.net, Meta
+host-suffix, fbinc.com, Meta
+host-suffix, fbinnovation.com, Meta
+host-suffix, fbmarketing.com, Meta
+host-suffix, fbreg.com, Meta
+host-suffix, fbrpms.com, Meta
+host-suffix, fbfeedback.com, Meta
+host-suffix, fbhome.com, Meta
+host-suffix, careersatfb.com, Meta
+host-suffix, f8.com, Meta
+host-suffix, fbf8.com, Meta
+host-suffix, accountkit.com, Meta
+host-suffix, crowdtangle.com, Meta
+host-suffix, freebasics.com, Meta
+host-suffix, freebasics.net, Meta
+host-suffix, internet.org, Meta
+host-suffix, workplace.com, Meta
+host-suffix, facebookwork.com, Meta
+host-suffix, fbworkmail.com, Meta
+host-suffix, workplaceusecases.com, Meta
+
+# --- Messenger ---
+host-suffix, messenger.com, Meta
+host-suffix, m.me, Meta
+host-suffix, fbmessenger.com, Meta
+host-suffix, messengerdevelopers.com, Meta
+host-suffix, nbabot.net, Meta
+
+# --- Instagram ---
+host-suffix, instagram.com, Meta
+host-suffix, cdninstagram.com, Meta
+host-suffix, instagr.am, Meta
+host-suffix, ig.me, Meta
+host-suffix, igcdn.com, Meta
+host-suffix, igsonar.com, Meta
+host-suffix, igtv.com, Meta
+host-suffix, instagram-brand.com, Meta
+host-suffix, instagram-engineering.com, Meta
+host-suffix, instagram-help.com, Meta
+host-suffix, instagram-press.com, Meta
+host-suffix, instagram-press.net, Meta
+host-suffix, instagrampartners.com, Meta
+
+# --- Threads ---
+host-suffix, threads.com, Meta
+host-suffix, threads.net, Meta
+
+# --- WhatsApp / 隐私中继 ---
+host-suffix, whatsapp.com, Meta
+host-suffix, whatsapp.net, Meta
+host-suffix, wa.me, Meta
+host-suffix, whatsapp.biz, Meta
+host-suffix, whatsappbrand.com, Meta
+host-suffix, whatsapp.cc, Meta
+host-suffix, whatsapp.info, Meta
+host-suffix, whatsapp.org, Meta
+host-suffix, whatsapp.tv, Meta
+host, meta-ohttp-relay-prod.fastly-edge.com, Meta
+host, meta.privacy-gateway.cloudflare.com, Meta
+host, whatsapp-api.arkoselabs.com, Meta
+
+# --- Oculus / Meta Quest / Horizon / Mapillary ---
+host-suffix, oculus.com, Meta
+host-suffix, oculuscdn.com, Meta
+host-suffix, ocul.us, Meta
+host-suffix, oculusvr.com, Meta
+host-suffix, oculusrift.com, Meta
+host-suffix, oculusconnect.com, Meta
+host-suffix, oculusblog.com, Meta
+host-suffix, oculusbrand.com, Meta
+host-suffix, oculusforbusiness.com, Meta
+host-suffix, oculus3d.com, Meta
+host-suffix, oculus-china.com, Meta
+host-suffix, powersunitedvr.com, Meta
+host-suffix, mapillary.com, Meta

@@ -1,0 +1,3 @@
+# Generated from canonical manifests; run python QuantumultX/generate.py.
+# 个人强制拦截 IP（置于 NoDnsLeak.list 之后的 IP 规则区）
+ip-cidr, 0.0.0.0/32, reject

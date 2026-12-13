@@ -1,0 +1,120 @@
+# Generated from canonical manifests; run python QuantumultX/generate.py.
+# =====================================================================
+# 港美股券商专属分流规则（富途 / 长桥 / IBKR / 老虎 / 嘉信 / 华盛 / 微牛等）
+# Quantumult X 原生纯域名分流规则（opt-parser=false，零 IP / 零 ASN）
+# =====================================================================
+
+# --- 富途 Futu / moomoo ---
+host-suffix, futunn.com, 港美股券商
+host-suffix, futuhk.com, 港美股券商
+host-suffix, futuhk1.com, 港美股券商
+host-suffix, futuhk2.com, 港美股券商
+host-suffix, futuhongkong.com, 港美股券商
+host-suffix, futuhkapp.com, 港美股券商
+host-suffix, futufin.com, 港美股券商
+host-suffix, futustatic.com, 港美股券商
+host-suffix, futu.com, 港美股券商
+host-suffix, futu.cn, 港美股券商
+host-suffix, futu.hk, 港美股券商
+host-suffix, futu.link, 港美股券商
+host-suffix, futu5.com, 港美股券商
+host-suffix, futuau.com, 港美股券商
+host-suffix, futusg.com, 港美股券商
+host-suffix, futuie.com, 港美股券商
+host-suffix, futuinc.com, 港美股券商
+host-suffix, futuniuniu.com, 港美股券商
+host-suffix, futuholdings.com, 港美股券商
+host-suffix, futuesop.com, 港美股券商
+host-suffix, ftesop.com, 港美股券商
+host-suffix, futubull.cn, 港美股券商
+host-suffix, futuchain.com, 港美股券商
+host-suffix, fututrade.com, 港美股券商
+host-suffix, fututrustee.com, 港美股券商
+host-suffix, futuoa.com, 港美股券商
+host-suffix, futubos.com, 港美股券商
+host-suffix, futuhn.com, 港美股券商
+host-suffix, moomoo.com, 港美股券商
+host-suffix, moomooapp.com, 港美股券商
+host-suffix, moomoocn.com, 港美股券商
+host-suffix, moomoobull.com, 港美股券商
+host-suffix, moomooequity.com, 港美股券商
+host-suffix, moomootrustee.com, 港美股券商
+host-suffix, moomoocrypto.com, 港美股券商
+
+# --- 长桥 Longbridge / LongPort ---
+host-suffix, longbridge.com, 港美股券商
+host-suffix, longbridge.hk, 港美股券商
+host-suffix, longbridge.sg, 港美股券商
+host-suffix, longbridge.global, 港美股券商
+host-suffix, longbridge.cloud, 港美股券商
+host-suffix, longbridge.cn, 港美股券商
+host-suffix, longbridgeapp.com, 港美股券商
+host-suffix, longbridgehk.com, 港美股券商
+host-suffix, longportapp.com, 港美股券商
+host-suffix, longportapp.cn, 港美股券商
+host-suffix, lbkrs.com, 港美股券商
+host-suffix, lbctrl.com, 港美股券商
+host-suffix, wbrks.com, 港美股券商
+
+# --- 盈透证券 Interactive Brokers (IBKR) ---
+host-suffix, interactivebrokers.com, 港美股券商
+host-suffix, interactivebrokers.com.hk, 港美股券商
+host-suffix, interactivebrokers.com.sg, 港美股券商
+host-suffix, interactivebrokers.co.uk, 港美股券商
+host-suffix, interactivebrokers.eu, 港美股券商
+host-suffix, interactivebrokers.ca, 港美股券商
+host-suffix, interactivebrokers.com.au, 港美股券商
+host-suffix, interactivebrokers.co.jp, 港美股券商
+host-suffix, ibkr.com, 港美股券商
+host-suffix, ibkr.com.cn, 港美股券商
+host-suffix, ibkr.com.sg, 港美股券商
+host-suffix, ibkram.com, 港美股券商
+host-suffix, clientam.com, 港美股券商
+host-suffix, clientam.com.hk, 港美股券商
+host-suffix, clientam.ch, 港美股券商
+host-suffix, greenwichcompliance.com, 港美股券商
+
+# --- 老虎证券 Tiger Brokers ---
+host-suffix, itiger.com, 港美股券商
+host-suffix, itigerup.com, 港美股券商
+host-suffix, itigergrowtha.com, 港美股券商
+host-suffix, laohu8.com, 港美股券商
+host-suffix, tigerfintech.com, 港美股券商
+host-suffix, tigerbrokers.com, 港美股券商
+host-suffix, tigerbrokers.com.sg, 港美股券商
+host-suffix, tigerbrokers.com.hk, 港美股券商
+host-suffix, tigerbrokers.net, 港美股券商
+host-suffix, tigerbrokers.nz, 港美股券商
+host-suffix, tigertrade.app, 港美股券商
+host-suffix, tradeup.com, 港美股券商
+host-suffix, tigerbbs.com, 港美股券商
+host-suffix, tigerbbs.cn, 港美股券商
+host-suffix, xiaohu8.com, 港美股券商
+host-suffix, zhijianfengyi.com, 港美股券商
+host-suffix, zhijianfengyi.cn, 港美股券商
+host-suffix, skytigris.cn, 港美股券商
+
+# --- 嘉信理财 Charles Schwab ---
+host-suffix, schwab.com, 港美股券商
+host-suffix, schwab.com.hk, 港美股券商
+host-suffix, schwab.com.sg, 港美股券商
+host-suffix, schwab.com.au, 港美股券商
+host-suffix, schwab.co.uk, 港美股券商
+host-suffix, schwab.com.cn, 港美股券商
+host-suffix, schwabcharitable.org, 港美股券商
+host-suffix, schwabinstitutional.com, 港美股券商
+host-suffix, schwab.acsitefactory.com, 港美股券商
+
+# --- 华盛 / 微牛 / 第一证券 / 盈立 / 复星 / TradingView ---
+host-suffix, hstong.com, 港美股券商
+host-suffix, vbkr.com, 港美股券商
+host-suffix, webull.com, 港美股券商
+host-suffix, webull.hk, 港美股券商
+host-suffix, webullfintech.com, 港美股券商
+host-suffix, webullfinance.com, 港美股券商
+host-suffix, firstrade.com, 港美股券商
+host-suffix, usmart.hk, 港美股券商
+host-suffix, usmart66.com, 港美股券商
+host-suffix, usmartglobal.com, 港美股券商
+host-suffix, fosunwealth.com, 港美股券商
+host-suffix, tradingview.com, 港美股券商

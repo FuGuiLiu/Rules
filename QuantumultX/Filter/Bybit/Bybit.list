@@ -1,0 +1,30 @@
+# Generated from canonical manifests; run python QuantumultX/generate.py.
+# =====================================================================
+# Bybit 专属分流规则（含 Bybit Global 与 Bybit EU / NL / KZ / TR 完整域，双端一致）
+# Quantumult X 原生纯域名分流规则（opt-parser=false，零 IP / 零 ASN）
+# =====================================================================
+
+# --- Bybit Global 与区域主站（含 Bybit EU / NL） ---
+host-suffix, bybit.com, Bybit
+host-suffix, bybit.eu, Bybit
+host-suffix, bybit.nl, Bybit
+host-suffix, bybit.biz, Bybit
+host-suffix, bybit.cloud, Bybit
+host-suffix, bybit.kz, Bybit
+host-suffix, bybit.org, Bybit
+host-suffix, bybit.tr, Bybit
+host-suffix, bybitgeorgia.ge, Bybit
+host-suffix, bybit-global.com, Bybit
+host-suffix, bybitglobal.com, Bybit
+
+# --- Bybit API / App / 静态资源 / 客服 ---
+host-suffix, byapis.com, Bybit
+host-suffix, byapps.net, Bybit
+host-suffix, byabcde.com, Bybit
+host-suffix, bybdc6.com, Bybit
+host-suffix, bycbe.com, Bybit
+host-suffix, bycsi.com, Bybit
+host-suffix, byd3c3.com, Bybit
+host-suffix, bymj.io, Bybit
+host-suffix, bytick.com, Bybit
+host, bybit.ada.support, Bybit

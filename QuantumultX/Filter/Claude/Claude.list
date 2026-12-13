@@ -1,0 +1,13 @@
+# Generated from canonical manifests; run python QuantumultX/generate.py.
+# Claude / Anthropic Quantumult X 原生纯域名分流规则（零 IP / 零宽泛第三方域名）
+host-suffix, anthropic.com, Anthropic
+host-suffix, claude.ai, Anthropic
+host-suffix, claude.com, Anthropic
+host-suffix, clau.de, Anthropic
+host-suffix, claudemcpclient.com, Anthropic
+host-suffix, claudemcpcontent.com, Anthropic
+host-suffix, claudeusercontent.com, Anthropic
+host, servd-anthropic-website.b-cdn.net, Anthropic
+host, anthropic.com.cdn.cloudflare.net, Anthropic
+host, anthropic.auth0.com, Anthropic
+host, anthropic-com.ghost.io, Anthropic

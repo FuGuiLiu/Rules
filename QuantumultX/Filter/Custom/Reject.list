@@ -1,0 +1,5 @@
+# Generated from canonical manifests; run python QuantumultX/generate.py.
+# 个人强制拦截（反诈 / 异常上报）（Quantumult X 原生纯域名格式，零 IP / 零 ASN）
+host-keyword, 96110, reject
+host-suffix, gjfzpt.cn, reject
+host, msmp.abchina.com.cn, reject

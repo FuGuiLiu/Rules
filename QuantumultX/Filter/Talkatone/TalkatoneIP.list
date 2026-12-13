@@ -1,0 +1,9 @@
+# Generated from canonical manifests; run python QuantumultX/generate.py.
+# =====================================================================
+# Talkatone 专属公网 IP 段（置于 NoDnsLeak.list 之后的 IP 规则区）
+# =====================================================================
+ip-cidr, 50.117.27.0/24, Talkatone
+ip-cidr, 63.251.124.0/24, Talkatone
+ip-cidr, 69.46.75.0/24, Talkatone
+ip-cidr, 205.164.56.0/24, Talkatone
+ip-cidr, 216.172.154.0/24, Talkatone

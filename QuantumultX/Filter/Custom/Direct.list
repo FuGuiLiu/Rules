@@ -1,0 +1,4 @@
+# Generated from canonical manifests; run python QuantumultX/generate.py.
+# 个人强制直连 / 误杀白名单（Quantumult X 原生纯域名格式，零 IP / 零 ASN）
+host, prpr.96110.cn.com, direct
+host-suffix, snssdk.com, direct

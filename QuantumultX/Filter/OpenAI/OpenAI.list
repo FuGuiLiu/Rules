@@ -1,0 +1,27 @@
+# Generated from canonical manifests; run python QuantumultX/generate.py.
+# OpenAI / ChatGPT Quantumult X 原生纯域名分流规则（零 IP / 零宽泛第三方域名）
+host-suffix, openai.com, ChatGPT
+host-suffix, openai.org, ChatGPT
+host-suffix, chatgpt.com, ChatGPT
+host-suffix, chatgpt.site, ChatGPT
+host-suffix, chat.com, ChatGPT
+host-suffix, sora.com, ChatGPT
+host-suffix, searchgpt.com, ChatGPT
+host-suffix, openaimerge.com, ChatGPT
+host-suffix, crixet.com, ChatGPT
+host-suffix, oaistatic.com, ChatGPT
+host-suffix, oaiusercontent.com, ChatGPT
+host-suffix, oaistatsig.com, ChatGPT
+host-suffix, openai.com.cdn.cloudflare.net, ChatGPT
+host-suffix, chatgpt.livekit.cloud, ChatGPT
+host, openaiapi-site.azureedge.net, ChatGPT
+host, openaiassets.blob.core.windows.net, ChatGPT
+host, openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net, ChatGPT
+host, openaicom.imgix.net, ChatGPT
+host, openaicomproductionae4b.blob.core.windows.net, ChatGPT
+host, production-openaicom-storage.azureedge.net, ChatGPT
+host, o207216.ingest.sentry.io, ChatGPT
+host, o207216.ingest.us.sentry.io, ChatGPT
+host, o33249.ingest.sentry.io, ChatGPT
+host, o33249.ingest.us.sentry.io, ChatGPT
+host, openai.qualtrics.com, ChatGPT

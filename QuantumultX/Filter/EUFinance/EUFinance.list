@@ -1,0 +1,24 @@
+# Generated from canonical manifests; run python QuantumultX/generate.py.
+# =====================================================================
+# 欧区金融专属分流规则（N26 / Amex DE / MyFin / Neverless，建议锁定德国/欧盟干净节点）
+# Quantumult X 原生纯域名分流规则（opt-parser=false，零 IP / 零 ASN）
+# =====================================================================
+
+# --- N26 德国数字银行 ---
+host-suffix, n26.com, 欧区金融
+host-suffix, tech26.de, 欧区金融
+host-suffix, number26.de, 欧区金融
+host, n26.my.site.com, 欧区金融
+host-suffix, n26.kontenwechsel.de, 欧区金融
+host, n26-eu.c2nwa3.net, 欧区金融
+
+# --- American Express DE（德国运通及核心运通域） ---
+host-suffix, americanexpress.de, 欧区金融
+host-suffix, americanexpress.com, 欧区金融
+host-suffix, aexp.com, 欧区金融
+host-suffix, aexp-static.com, 欧区金融
+host-suffix, amex.com, 欧区金融
+
+# --- MyFin (BG/EU) & Neverless (EU MiCA) ---
+host-suffix, myfin.bg, 欧区金融
+host-suffix, neverless.com, 欧区金融

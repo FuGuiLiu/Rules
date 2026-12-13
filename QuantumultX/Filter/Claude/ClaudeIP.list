@@ -1,0 +1,5 @@
+# Generated from canonical manifests; run python QuantumultX/generate.py.
+# Claude / Anthropic (AS399358) IP 段（置于 NoDnsLeak.list 之后的 IP 规则区）
+ip-cidr, 160.79.104.0/21, Anthropic
+ip6-cidr, 2607:6bc0::/32, Anthropic
+ip-asn, 399358, Anthropic

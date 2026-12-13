@@ -1,0 +1,18 @@
+# Generated from canonical manifests; run python QuantumultX/generate.py.
+# Steam Service Quantumult X 原生纯域名分流规则（目标策略：Steam）
+host-suffix, steampowered.com, Steam
+host-suffix, steamcommunity.com, Steam
+host-suffix, steamstatic.com, Steam
+host-suffix, steam-chat.com, Steam
+host-suffix, steamgames.com, Steam
+host-suffix, steamusercontent.com, Steam
+host-suffix, steam.tv, Steam
+host-suffix, s.team, Steam
+host, steambroadcast.akamaized.net, Steam
+host, steamcommunity-a.akamaihd.net, Steam
+host, steammobile.akamaized.net, Steam
+host, steamstore-a.akamaihd.net, Steam
+host, steamusercontent-a.akamaihd.net, Steam
+host, steamuserimages-a.akamaihd.net, Steam
+host, steamvideo-a.akamaihd.net, Steam
+host, steamsupport.valvesoftware.com, Steam

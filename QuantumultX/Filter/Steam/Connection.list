@@ -1,0 +1,4 @@
+# Generated from canonical manifests; run python QuantumultX/generate.py.
+# Steam Connection Quantumult X 原生纯域名分流规则（目标策略：Steam直连）
+host-suffix, cm.steampowered.com, Steam直连
+host-suffix, steamserver.net, Steam直连

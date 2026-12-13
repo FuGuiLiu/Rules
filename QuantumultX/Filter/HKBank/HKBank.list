@@ -1,0 +1,82 @@
+# Generated from canonical manifests; run python QuantumultX/generate.py.
+# =====================================================================
+# 香港银行 / 支付宝HK 专属分流规则（默认直连，可按需切香港/代理/REJECT）
+# Quantumult X 原生纯域名分流规则（opt-parser=false，零 IP / 零 ASN）
+# =====================================================================
+
+# --- 中银香港 BOCHK（含中银信用卡 / 中银国际） ---
+host-suffix, bochk.com, 香港银行
+host-suffix, bochk.com.hk, 香港银行
+host-suffix, bocgroup.com, 香港银行
+host-suffix, boccc.com.hk, 香港银行
+host-suffix, boci.com.hk, 香港银行
+host-suffix, posangonline.com, 香港银行
+
+# --- 工银亚洲 ICBC Asia（精准子域隔离内地 icbc.com.cn） ---
+host-suffix, icbcasia.com, 香港银行
+host-suffix, myebankasia.icbc.com.cn, 香港银行
+host-suffix, corpebankasia.icbc.com.cn, 香港银行
+
+# --- 众安银行 ZA Bank（含专属 CDN 与监控域） ---
+host-suffix, za.group, 香港银行
+host-suffix, zabank.com.hk, 香港银行
+host-suffix, zainvest.group, 香港银行
+host-suffix, zaticdn.com, 香港银行
+host-suffix, zajourney.com, 香港银行
+host-suffix, zaintl.com, 香港银行
+host-suffix, zafinsvc.com, 香港银行
+host-suffix, zatech.com, 香港银行
+
+# --- 恒生银行 Hang Seng Bank HK ---
+host-suffix, hangseng.com, 香港银行
+host-suffix, hangseng.com.hk, 香港银行
+
+# --- 汇丰香港 HSBC HK（含集团云域 vv1865 / AWS WAF 专域） ---
+host-suffix, hsbc.com.hk, 香港银行
+host-suffix, hsbc.hk, 香港银行
+host-suffix, hk.hsbc.com, 香港银行
+host-suffix, hsbcnet.com, 香港银行
+host-suffix, cloud.hsbc, 香港银行
+host-suffix, vv1865.com, 香港银行
+host, hsbc.edge.sdk.awswaf.com, 香港银行
+
+# --- 大象银行 EleBank（原天星银行 Airstar Bank） ---
+host-suffix, elebank.com, 香港银行
+host-suffix, airstarbank.com, 香港银行
+
+# --- 平安壹账通银行 PAObank / Ping An Digital Bank ---
+host-suffix, paob.com.hk, 香港银行
+host-suffix, pingandb.com, 香港银行
+
+# --- 蚂蚁银行 Ant Bank HK & 支付宝HK AlipayHK（精准隔离内地 alipay.com） ---
+host-suffix, antbank.hk, 香港银行
+host-suffix, antbank.com.hk, 香港银行
+host, antbank-cdn.marmot-cloud.com, 香港银行
+host-suffix, alipayhk.com, 香港银行
+host-suffix, alipay.hk, 香港银行
+host-suffix, alipayhk.co, 香港银行
+host, basement-hk.alipay.com, 香港银行
+
+# --- 其他香港主流实体与数字银行 ---
+host-suffix, mox.com, 香港银行
+host-suffix, welab.bank, 香港银行
+host-suffix, fusionbank.com, 香港银行
+host-suffix, livibank.com, 香港银行
+host-suffix, livi.bank, 香港银行
+host-suffix, hkbea.com, 香港银行
+host-suffix, sc.com.hk, 香港银行
+host-suffix, standardchartered.com.hk, 香港银行
+host-suffix, citibank.com.hk, 香港银行
+host-suffix, dbs.com.hk, 香港银行
+host-suffix, cmbwinglungbank.com, 香港银行
+host-suffix, cncbinternational.com, 香港银行
+host-suffix, ncb.com.hk, 香港银行
+host-suffix, chiyubank.com, 香港银行
+host-suffix, dahsing.com, 香港银行
+host-suffix, bankcomm.com.hk, 香港银行
+host-suffix, chbank.com, 香港银行
+host-suffix, fubonbank.com.hk, 香港银行
+host-suffix, publicbank.com.hk, 香港银行
+host-suffix, shacombank.com.hk, 香港银行
+host-suffix, ocbc.com.hk, 香港银行
+host-suffix, ocbcwhhk.com, 香港银行

@@ -1,0 +1,10 @@
+# Generated from canonical manifests; run python QuantumultX/generate.py.
+# Steam Download Quantumult X 原生纯域名分流规则（目标策略：Steam直连）
+host-suffix, steamcontent.com, Steam直连
+host-suffix, dl.steam.clngaa.com, Steam直连
+host-suffix, st.dl.bscstorage.net, Steam直连
+host-suffix, st.dl.eccdnx.com, Steam直连
+host-suffix, st.dl.pinyuncloud.com, Steam直连
+host, lv.queniujq.cn, Steam直连
+host, xz.pphimalayanrt.com, Steam直连
+host, steamcdn-a.akamaihd.net, Steam直连

@@ -1,0 +1,53 @@
+# Generated from canonical manifests; run python QuantumultX/generate.py.
+# =====================================================================
+# 跨境电商专属分流规则（Amazon 全球零售 + eBay，严禁劫持 AWS 云域名）
+# Quantumult X 原生纯域名分流规则（opt-parser=false，零 IP / 零 ASN）
+# =====================================================================
+
+# --- Amazon 全球零售与媒体 CDN（不含 amazonaws.com / cloudfront.net） ---
+host-suffix, amazon.com, 跨境电商
+host-suffix, amazon.co.jp, 跨境电商
+host-suffix, amazon.co.uk, 跨境电商
+host-suffix, amazon.de, 跨境电商
+host-suffix, amazon.fr, 跨境电商
+host-suffix, amazon.ca, 跨境电商
+host-suffix, amazon.com.au, 跨境电商
+host-suffix, amazon.sg, 跨境电商
+host-suffix, amazon.it, 跨境电商
+host-suffix, amazon.es, 跨境电商
+host-suffix, amazon.nl, 跨境电商
+host-suffix, amazon.se, 跨境电商
+host-suffix, amazon.pl, 跨境电商
+host-suffix, amazon.in, 跨境电商
+host-suffix, amazon.com.mx, 跨境电商
+host-suffix, amazon.com.br, 跨境电商
+host-suffix, amazon.ae, 跨境电商
+host-suffix, amazon.sa, 跨境电商
+host-suffix, amzn.to, 跨境电商
+host-suffix, amzn.eu, 跨境电商
+host-suffix, amzn.asia, 跨境电商
+host-suffix, amzn.com, 跨境电商
+host-suffix, media-amazon.com, 跨境电商
+host-suffix, images-amazon.com, 跨境电商
+host-suffix, ssl-images-amazon.com, 跨境电商
+host-suffix, amazonpay.com, 跨境电商
+host-suffix, amazonpay.jp, 跨境电商
+
+# --- eBay 全球零售与图片 CDN ---
+host-suffix, ebay.com, 跨境电商
+host-suffix, ebay.co.uk, 跨境电商
+host-suffix, ebay.de, 跨境电商
+host-suffix, ebay.fr, 跨境电商
+host-suffix, ebay.ca, 跨境电商
+host-suffix, ebay.com.au, 跨境电商
+host-suffix, ebay.com.hk, 跨境电商
+host-suffix, ebay.com.sg, 跨境电商
+host-suffix, ebay.co.jp, 跨境电商
+host-suffix, ebay.it, 跨境电商
+host-suffix, ebay.es, 跨境电商
+host-suffix, ebay.nl, 跨境电商
+host-suffix, ebaystatic.com, 跨境电商
+host-suffix, ebayimg.com, 跨境电商
+host-suffix, ebaycdn.net, 跨境电商
+host-suffix, ebayinc.com, 跨境电商
+host-suffix, ebaydesc.com, 跨境电商

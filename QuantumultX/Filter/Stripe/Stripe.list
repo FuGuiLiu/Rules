@@ -1,0 +1,7 @@
+# Generated from canonical manifests; run python QuantumultX/generate.py.
+# Stripe Quantumult X 原生纯域名分流规则
+host-suffix, stripe.com, Stripe
+host-suffix, stripe.network, Stripe
+host-suffix, link.com, Stripe
+host-suffix, stripecdn.com, Stripe
+host-suffix, stripe-terminal-local-reader.net, Stripe

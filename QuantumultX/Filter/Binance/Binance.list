@@ -1,0 +1,55 @@
+# Generated from canonical manifests; run python QuantumultX/generate.py.
+# =====================================================================
+# Binance 币安专属分流规则（合并 v2fly 与 bm7 官方域，剔除 appsflayer 与 AppsFlyer 追踪域）
+# Quantumult X 原生纯域名分流规则（opt-parser=false，零 IP / 零 ASN）
+# =====================================================================
+
+# --- Binance 主站与地区镜像 ---
+host-suffix, binance.com, Binance
+host-suffix, binance.cc, Binance
+host-suffix, binance.charity, Binance
+host-suffix, binance.cloud, Binance
+host-suffix, binance.co, Binance
+host-suffix, binance.info, Binance
+host-suffix, binance.me, Binance
+host-suffix, binance.net, Binance
+host-suffix, binance.org, Binance
+host-suffix, binance.us, Binance
+host-suffix, binance.vision, Binance
+host-suffix, binancecnt.com, Binance
+host-suffix, binancefuture.com, Binance
+host-suffix, binancezh.be, Binance
+host-suffix, binancezh.biz, Binance
+host-suffix, binancezh.cc, Binance
+host-suffix, binancezh.co, Binance
+host-suffix, binancezh.com, Binance
+host-suffix, binancezh.info, Binance
+host-suffix, binancezh.ink, Binance
+host-suffix, binancezh.kim, Binance
+host-suffix, binancezh.link, Binance
+host-suffix, binancezh.live, Binance
+host-suffix, binancezh.mobi, Binance
+host-suffix, binancezh.net, Binance
+host-suffix, binancezh.pro, Binance
+host-suffix, binancezh.sh, Binance
+host-suffix, binancezh.top, Binance
+
+# --- Binance API / CDN / BNB Chain / SaaS ---
+host-suffix, binanceapi.com, Binance
+host-suffix, binanceru.net, Binance
+host-suffix, bmwweb.solutions, Binance
+host-suffix, bnappweb.black, Binance
+host-suffix, bnappzh.co, Binance
+host-suffix, bnbstatic.com, Binance
+host-suffix, bnbchain.org, Binance
+host-suffix, bnbzh.ac, Binance
+host-suffix, bntrace.com, Binance
+host-suffix, bsappapi.cc, Binance
+host-suffix, bsappapi.com, Binance
+host-suffix, bscdnweb.com, Binance
+host-suffix, nftstatic.com, Binance
+host-suffix, saasexch.cc, Binance
+host-suffix, saasexch.co, Binance
+host-suffix, saasexch.com, Binance
+host-suffix, saasexch.info, Binance
+host-suffix, saasexch.io, Binance

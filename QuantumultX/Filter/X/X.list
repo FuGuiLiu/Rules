@@ -1,0 +1,35 @@
+# Generated from canonical manifests; run python QuantumultX/generate.py.
+# =====================================================================
+# X (Twitter) + Grok / xAI 专属分流规则（双端统一，防账号风控）
+# Quantumult X 原生纯域名分流规则（opt-parser=false，零 IP / 零 ASN）
+# =====================================================================
+
+# --- X / Twitter 核心域名与媒体 CDN ---
+host-suffix, x.com, X
+host-suffix, twitter.com, X
+host-suffix, t.co, X
+host-suffix, twimg.com, X
+host-suffix, twttr.com, X
+host-suffix, twttr.net, X
+host-suffix, twtrdns.net, X
+host-suffix, twvid.com, X
+host-suffix, tweetdeck.com, X
+host-suffix, twitter.jp, X
+host-suffix, twitter.biz, X
+host-suffix, twittercommunity.com, X
+host-suffix, twitterinc.com, X
+host-suffix, twitteroauth.com, X
+host-suffix, twitterstat.us, X
+host-suffix, twitterflightschool.com, X
+host-suffix, cms-twdigitalassets.com, X
+host-suffix, pscp.tv, X
+host-suffix, periscope.tv, X
+host-suffix, twitpic.com, X
+host-suffix, vine.co, X
+host-suffix, twitter.map.fastly.net, X
+
+# --- Grok / xAI ---
+host-suffix, x.ai, X
+host-suffix, grok.com, X
+host-suffix, grokbot.com, X
+host-suffix, grokipedia.com, X

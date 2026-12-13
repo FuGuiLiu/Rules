@@ -1,0 +1,72 @@
+# Generated from canonical manifests; run python QuantumultX/generate.py.
+# =====================================================================
+# 跨境钱包 / 海外数字银行专属分流规则（Wise / Revolut / Monzo / iFAST GB / OCBC / dtcpay / Bitget Wallet / PokePay 等）
+# Quantumult X 原生纯域名分流规则（opt-parser=false，零 IP / 零 ASN）
+# =====================================================================
+
+# --- Wise (TransferWise) ---
+host-suffix, wise.com, 跨境钱包
+host-suffix, transferwise.com, 跨境钱包
+host-suffix, wi.se, 跨境钱包
+host-suffix, wiseconnect.io, 跨境钱包
+
+# --- Revolut ---
+host-suffix, revolut.com, 跨境钱包
+host-suffix, revolut.me, 跨境钱包
+host-suffix, revolut.codes, 跨境钱包
+
+# --- 英国数字银行（Monzo / iFAST Global Bank / Starling） ---
+host-suffix, monzo.com, 跨境钱包
+host-suffix, monzo.me, 跨境钱包
+host-suffix, starlingbank.com, 跨境钱包
+host-suffix, ifastgb.com, 跨境钱包
+host-suffix, ifastglobalbank.com, 跨境钱包
+host-suffix, ifastcorp.com, 跨境钱包
+host-suffix, ifast-azure.com, 跨境钱包
+host-suffix, fsm.global, 跨境钱包
+host-suffix, fundsupermart.com, 跨境钱包
+
+# --- 新加坡华侨银行 OCBC & dtcpay（精准隔离香港 ocbc.com.hk） ---
+host-suffix, ocbc.com, 跨境钱包
+host-suffix, iocbc.com, 跨境钱包
+host-suffix, bankofsingapore.com, 跨境钱包
+host-suffix, ocbc.com.my, 跨境钱包
+host-suffix, dtcpay.com, 跨境钱包
+
+# --- 跨境收款与美区数字银行（Payoneer / Airwallex / Mercury / Relay / Chime / SoFi） ---
+host-suffix, payoneer.com, 跨境钱包
+host-suffix, airwallex.com, 跨境钱包
+host-suffix, mercury.com, 跨境钱包
+host-suffix, relayfi.com, 跨境钱包
+host-suffix, chime.com, 跨境钱包
+host-suffix, sofi.com, 跨境钱包
+
+# --- Bitget Wallet（原 BitKeep，含实测 web3.bgw.live 与 CDN 域） ---
+host-suffix, bitget.com, 跨境钱包
+host-suffix, bitget.cloud, 跨境钱包
+host-suffix, bitget.site, 跨境钱包
+host-suffix, bitgetpro.site, 跨境钱包
+host-suffix, bitgetstatic.com, 跨境钱包
+host-suffix, bitkeep.com, 跨境钱包
+host-suffix, bitkeep.fun, 跨境钱包
+host-suffix, bitkeep.io, 跨境钱包
+host-suffix, bitkeep.me, 跨境钱包
+host-suffix, bitkeep.page, 跨境钱包
+host-suffix, bitkeep.vip, 跨境钱包
+host-suffix, bgw.live, 跨境钱包
+host-suffix, bjxnyj.com, 跨境钱包
+host-suffix, jjdsn.site, 跨境钱包
+host-suffix, jjdsn.vip, 跨境钱包
+
+# --- 常用虚拟卡 / U卡（PokePay / RedotPay / Infini / OneKey / WildCard 等） ---
+host-suffix, pokepay.cc, 跨境钱包
+host-suffix, pokepay.com, 跨境钱包
+host-suffix, redotpay.com, 跨境钱包
+host-suffix, infini.money, 跨境钱包
+host-suffix, onekey.so, 跨境钱包
+host-suffix, onekey.card, 跨境钱包
+host-suffix, depay.one, 跨境钱包
+host-suffix, dupay.one, 跨境钱包
+host-suffix, bewildcard.com, 跨境钱包
+host-suffix, fomepay.com, 跨境钱包
+host-suffix, nobepay.com, 跨境钱包

@@ -1,0 +1,64 @@
+# Generated from canonical manifests; run python QuantumultX/generate.py.
+# =====================================================================
+# 海外游戏平台专属分流规则（Epic / Blizzard / Nintendo / PlayStation / Xbox / EA / Riot，严禁与 Steam 冲突）
+# Quantumult X 原生纯域名分流规则（opt-parser=false，零 IP / 零 ASN）
+# =====================================================================
+
+# --- Epic Games ---
+host-suffix, epicgames.com, 游戏平台
+host-suffix, epicgames.dev, 游戏平台
+host-suffix, unrealengine.com, 游戏平台
+host-suffix, eac-cdn.com, 游戏平台
+host-suffix, easyanticheat.net, 游戏平台
+host-suffix, fortnite.com, 游戏平台
+
+# --- Blizzard / Battle.net ---
+host-suffix, blizzard.com, 游戏平台
+host-suffix, battle.net, 游戏平台
+host-suffix, blizzardgearstore.com, 游戏平台
+host-suffix, blz-contentstack.com, 游戏平台
+host, blzddist1-a.akamaihd.net, 游戏平台
+
+# --- Nintendo ---
+host-suffix, nintendo.com, 游戏平台
+host-suffix, nintendo.net, 游戏平台
+host-suffix, nintendo.co.jp, 游戏平台
+host-suffix, nintendo.co.uk, 游戏平台
+host-suffix, nintendo.eu, 游戏平台
+host-suffix, nintendo.com.hk, 游戏平台
+host-suffix, nintendo.com.au, 游戏平台
+host-suffix, nintendoswitch.com, 游戏平台
+host-suffix, nintendowifi.net, 游戏平台
+host-suffix, amiibo.com, 游戏平台
+
+# --- PlayStation / PSN ---
+host-suffix, playstation.com, 游戏平台
+host-suffix, playstation.net, 游戏平台
+host-suffix, playstationnetwork.com, 游戏平台
+host-suffix, sonyentertainmentnetwork.com, 游戏平台
+
+# --- Xbox / Mojang / Bethesda ---
+host-suffix, xbox.com, 游戏平台
+host-suffix, xboxlive.com, 游戏平台
+host-suffix, xboxab.com, 游戏平台
+host-suffix, xboxservices.com, 游戏平台
+host-suffix, gamepass.com, 游戏平台
+host-suffix, minecraft.net, 游戏平台
+host-suffix, mojang.com, 游戏平台
+host-suffix, bethesda.net, 游戏平台
+
+# --- EA / Origin ---
+host-suffix, ea.com, 游戏平台
+host-suffix, origin.com, 游戏平台
+host-suffix, eaplay.com, 游戏平台
+host, eaassets-a.akamaihd.net, 游戏平台
+host-suffix, tnt-ea.com, 游戏平台
+
+# --- Riot Games ---
+host-suffix, riotgames.com, 游戏平台
+host-suffix, riotcdn.net, 游戏平台
+host-suffix, rgpub.io, 游戏平台
+host-suffix, leagueoflegends.com, 游戏平台
+host-suffix, playvalorant.com, 游戏平台
+host-suffix, valorant.com, 游戏平台
+host-suffix, pvp.net, 游戏平台

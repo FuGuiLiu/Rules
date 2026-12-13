@@ -1,0 +1,9 @@
+# Generated from canonical manifests; run python QuantumultX/generate.py.
+# =====================================================================
+# Quantumult X 零 DNS 泄露兜底规则（必须位于所有域名规则之后、所有 IP/GeoIP 规则之前）
+# 原理：匹配所有未命中前面精确/国内域名规则的未知域名并直接交远端代理解析，
+# 彻底跳过后续 IP/GeoIP 的本地 DNS 解析；纯 IP 连接不命中 host-keyword，
+# 仍正常落入下方专属服务 IP / LAN / 国内 IP / GeoIP 规则。
+# 放在 [filter_remote] 而非 [filter_local] 可避免官方 Issue #251 抢占远程规则。
+# =====================================================================
+host-keyword, ., 漏网之鱼
