@@ -13,6 +13,7 @@ DOMAIN-SUFFIX,chat.com
 DOMAIN-SUFFIX,sora.com
 DOMAIN-SUFFIX,searchgpt.com
 DOMAIN-SUFFIX,openaimerge.com
+DOMAIN-SUFFIX,openaifoundation.org
 DOMAIN-SUFFIX,crixet.com
 
 # --- 静态资源 / CDN / 语音 ---
@@ -20,6 +21,8 @@ DOMAIN-SUFFIX,oaistatic.com
 DOMAIN-SUFFIX,oaiusercontent.com
 DOMAIN-SUFFIX,oaistatsig.com
 DOMAIN-SUFFIX,openai.com.cdn.cloudflare.net
+DOMAIN,chatgpt.com.cdn.cloudflare.net
+DOMAIN,openai-api.arkoselabs.com
 DOMAIN-SUFFIX,chatgpt.livekit.cloud
 DOMAIN,openaiapi-site.azureedge.net
 DOMAIN,openaiassets.blob.core.windows.net

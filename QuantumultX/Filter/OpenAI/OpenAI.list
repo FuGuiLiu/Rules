@@ -8,11 +8,14 @@ host-suffix, chat.com, ChatGPT
 host-suffix, sora.com, ChatGPT
 host-suffix, searchgpt.com, ChatGPT
 host-suffix, openaimerge.com, ChatGPT
+host-suffix, openaifoundation.org, ChatGPT
 host-suffix, crixet.com, ChatGPT
 host-suffix, oaistatic.com, ChatGPT
 host-suffix, oaiusercontent.com, ChatGPT
 host-suffix, oaistatsig.com, ChatGPT
 host-suffix, openai.com.cdn.cloudflare.net, ChatGPT
+host, chatgpt.com.cdn.cloudflare.net, ChatGPT
+host, openai-api.arkoselabs.com, ChatGPT
 host-suffix, chatgpt.livekit.cloud, ChatGPT
 host, openaiapi-site.azureedge.net, ChatGPT
 host, openaiassets.blob.core.windows.net, ChatGPT

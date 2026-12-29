@@ -118,8 +118,12 @@ class QuantumultXRulesTests(unittest.TestCase):
             self.assertNotIn(bad, claude_txt.lower())
 
         openai_txt = self.outputs[Path('QuantumultX/Filter/OpenAI/OpenAI.list')]
-        for bad in ('challenges.cloudflare.com', 'auth0.com', 'arkoselabs', 'identrust', 'intercom', 'host-keyword, openai'):
+        for bad in ('challenges.cloudflare.com', 'auth0.com', 'identrust', 'intercom', 'host-keyword, openai'):
             self.assertNotIn(bad, openai_txt.lower())
+        self.assertEqual([line for line in openai_txt.splitlines() if 'arkoselabs' in line.lower()],
+                         ['host, openai-api.arkoselabs.com, ChatGPT'])
+        self.assertIn('host, chatgpt.com.cdn.cloudflare.net, ChatGPT', openai_txt)
+        self.assertIn('host-suffix, openaifoundation.org, ChatGPT', openai_txt)
         self.assertIn('host-suffix, chatgpt.com, ChatGPT', openai_txt)
         self.assertIn('host-suffix, chat.com, ChatGPT', openai_txt)
 
