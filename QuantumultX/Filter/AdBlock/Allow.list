@@ -1,0 +1,13 @@
+# Generated from AdBlock/manifests; run python3 -B AdBlock/generate.py.
+# 免证书去广告误杀护栏（原生 3 列 Quantumult X 格式）
+
+# --- 安全浏览检测保护（避免误拦网址安全检查） ---
+host, safebrowsing.urlsec.qq.com, direct
+
+# --- 电商商品图床保护（防止 AWAvenue 导致京东图片裂图） ---
+host, img2.360buyimg.com, direct
+
+# --- 字节系 TNC 调度保护（避免抖音 / 剪映加载变慢） ---
+host, tnc3-aliec2.bytedance.com, direct
+host, tnc3-alisc1.bytedance.com, direct
+host, tnc3-bjlgy.bytedance.com, direct

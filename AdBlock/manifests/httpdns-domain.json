@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "category": "httpdns-domain",
+  "target": "block",
+  "title": "App 自建 HTTPDNS 域名（迫使 App 回退走系统/网关加密 DNS）",
+  "sections": {
+    "app_httpdns": {
+      "label": "快手 / 陌陌等未入上游的 HTTPDNS 域名",
+      "rules": [
+        "DOMAIN,cdndns.kwd.inkuai.com",
+        "DOMAIN,hdns.k-dyn.com",
+        "DOMAIN,httpdns.immomo.com"
+      ]
+    }
+  }
+}

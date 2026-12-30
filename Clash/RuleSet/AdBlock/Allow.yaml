@@ -1,0 +1,11 @@
+# Generated from AdBlock/manifests; run python3 -B AdBlock/generate.py.
+# 免证书去广告误杀护栏（纯非 IP 域名规则，目标策略：DIRECT）
+payload:
+  # 安全浏览检测保护（避免误拦网址安全检查）
+  - DOMAIN,safebrowsing.urlsec.qq.com
+  # 电商商品图床保护（防止 AWAvenue 导致京东图片裂图）
+  - DOMAIN,img2.360buyimg.com
+  # 字节系 TNC 调度保护（避免抖音 / 剪映加载变慢）
+  - DOMAIN,tnc3-aliec2.bytedance.com
+  - DOMAIN,tnc3-alisc1.bytedance.com
+  - DOMAIN,tnc3-bjlgy.bytedance.com

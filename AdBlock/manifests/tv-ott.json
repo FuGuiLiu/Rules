@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "category": "tv-ott",
+  "target": "block",
+  "title": "智能电视 / OTT 开机与视频广告位",
+  "sections": {
+    "ott_video": {
+      "label": "OTT 视频广告位",
+      "rules": [
+        "DOMAIN,ad-evods.tianya.tv"
+      ]
+    }
+  }
+}

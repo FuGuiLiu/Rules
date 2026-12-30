@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "category": "allowlist",
+  "target": "allow",
+  "title": "免证书去广告误杀护栏（置于上游去广告规则之前，走 DIRECT）",
+  "sections": {
+    "safebrowsing": {
+      "label": "安全浏览检测保护（避免误拦网址安全检查）",
+      "rules": [
+        "DOMAIN,safebrowsing.urlsec.qq.com"
+      ]
+    },
+    "ecommerce_cdn": {
+      "label": "电商商品图床保护（防止 AWAvenue 导致京东图片裂图）",
+      "rules": [
+        "DOMAIN,img2.360buyimg.com"
+      ]
+    },
+    "bytedance_tnc": {
+      "label": "字节系 TNC 调度保护（避免抖音 / 剪映加载变慢）",
+      "rules": [
+        "DOMAIN,tnc3-aliec2.bytedance.com",
+        "DOMAIN,tnc3-alisc1.bytedance.com",
+        "DOMAIN,tnc3-bjlgy.bytedance.com"
+      ]
+    }
+  }
+}

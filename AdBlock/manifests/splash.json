@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "category": "splash",
+  "target": "block",
+  "title": "App 开屏广告（补足 skk.moe 与 AWAvenue 未覆盖项）",
+  "sections": {
+    "quark": {
+      "label": "夸克开屏广告（2026-12-30 iPad 实测捕获）",
+      "rules": [
+        "DOMAIN,splash.quark.cn"
+      ]
+    },
+    "zuoyebang": {
+      "label": "作业帮广告投放与开屏",
+      "rules": [
+        "DOMAIN,adx.zuoyebang.com"
+      ]
+    }
+  }
+}

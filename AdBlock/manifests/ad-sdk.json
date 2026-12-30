@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "category": "ad-sdk",
+  "target": "block",
+  "title": "第三方广告联盟 SDK（仅精确主机名，不伤主业务域）",
+  "sections": {
+    "alimama_tanx": {
+      "label": "阿里妈妈 Tanx 广告竞价与曝光",
+      "rules": [
+        "DOMAIN,df.tanx.com",
+        "DOMAIN,et.tanx.com",
+        "DOMAIN,opehs.tanx.com"
+      ]
+    },
+    "bytedance_ads": {
+      "label": "字节系广告素材 CDN",
+      "rules": [
+        "DOMAIN,lf-ad-ies.bytecdn.cn"
+      ]
+    },
+    "third_party_sdk": {
+      "label": "聚合广告联盟与广告日志 SDK",
+      "rules": [
+        "DOMAIN,ad.aggrxinc.com",
+        "DOMAIN,sdk-log.partner.sm.cn",
+        "DOMAIN,statis.miwuad.com"
+      ]
+    }
+  }
+}

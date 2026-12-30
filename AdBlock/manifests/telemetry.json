@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "category": "telemetry",
+  "target": "block",
+  "title": "高频隐私埋点与行为上报（仅精确非业务域名）",
+  "sections": {
+    "alibaba": {
+      "label": "阿里系移动端埋点与设备上报（2026-12-30 iPad 实测 .net 漏网）",
+      "rules": [
+        "DOMAIN,mum.alibabachengdun.net"
+      ]
+    },
+    "meituan": {
+      "label": "美团系埋点与投放上报（2026-12-30 iPad 实测捕获）",
+      "rules": [
+        "DOMAIN,ddplus.meituan.net"
+      ]
+    }
+  }
+}

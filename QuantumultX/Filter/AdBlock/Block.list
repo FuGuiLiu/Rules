@@ -1,0 +1,36 @@
+# Generated from AdBlock/manifests; run python3 -B AdBlock/generate.py.
+# 个人分类去广告与 HTTPDNS 补充规则（原生 3 列 Quantumult X 格式）
+
+# ========== [splash] App 开屏广告（补足 skk.moe 与 AWAvenue 未覆盖项） ==========
+# --- 夸克开屏广告（2026-12-30 iPad 实测捕获） ---
+host, splash.quark.cn, reject
+# --- 作业帮广告投放与开屏 ---
+host, adx.zuoyebang.com, reject
+
+# ========== [ad-sdk] 第三方广告联盟 SDK（仅精确主机名，不伤主业务域） ==========
+# --- 阿里妈妈 Tanx 广告竞价与曝光 ---
+host, df.tanx.com, reject
+host, et.tanx.com, reject
+host, opehs.tanx.com, reject
+# --- 字节系广告素材 CDN ---
+host, lf-ad-ies.bytecdn.cn, reject
+# --- 聚合广告联盟与广告日志 SDK ---
+host, ad.aggrxinc.com, reject
+host, sdk-log.partner.sm.cn, reject
+host, statis.miwuad.com, reject
+
+# ========== [telemetry] 高频隐私埋点与行为上报（仅精确非业务域名） ==========
+# --- 阿里系移动端埋点与设备上报（2026-12-30 iPad 实测 .net 漏网） ---
+host, mum.alibabachengdun.net, reject
+# --- 美团系埋点与投放上报（2026-12-30 iPad 实测捕获） ---
+host, ddplus.meituan.net, reject
+
+# ========== [tv-ott] 智能电视 / OTT 开机与视频广告位 ==========
+# --- OTT 视频广告位 ---
+host, ad-evods.tianya.tv, reject
+
+# ========== [httpdns-domain] App 自建 HTTPDNS 域名（迫使 App 回退走系统/网关加密 DNS） ==========
+# --- 快手 / 陌陌等未入上游的 HTTPDNS 域名 ---
+host, cdndns.kwd.inkuai.com, reject
+host, hdns.k-dyn.com, reject
+host, httpdns.immomo.com, reject

@@ -1,0 +1,21 @@
+# Generated from AdBlock/manifests; run python3 -B AdBlock/generate.py.
+# =====================================================================
+# 主流云厂商硬编码 HTTPDNS 专用 IP（全部加 no-resolve，置于后置 IP 规则区）
+# 建议策略：REJECT（快速拒绝促使 App 自动回退走系统/网关加密 DNS）
+# =====================================================================
+
+# --- 阿里云 HTTPDNS 官方专用网段（避开 223.5.5.5 / 223.6.6.6） ---
+IP-CIDR,203.107.1.0/24,no-resolve
+
+# --- 腾讯云 DNSPod 企业版 HTTPDNS 专用 IP（避开 119.29.29.29） ---
+IP-CIDR,119.29.29.98/32,no-resolve
+IP-CIDR,119.29.29.99/32,no-resolve
+
+# --- 百度智能云 HTTPDNS 官方 Anycast VIP（避开 180.76.76.76） ---
+IP-CIDR,180.76.76.200/32,no-resolve
+
+# --- 网易 HTTPDNS 专用服务器 IP ---
+IP-CIDR,59.111.239.61/32,no-resolve
+IP-CIDR,59.111.239.62/32,no-resolve
+IP-CIDR,115.236.121.51/32,no-resolve
+IP-CIDR,115.236.121.195/32,no-resolve
